@@ -1,0 +1,114 @@
+# Radiant Dawn
+
+[Disciplines](../../README.md#disciplines) · [Discipline Rules](#discipline-rules)
+
+Heal allies, expose enemies, and shape the battlefield with sunlight.
+
+## Class Proficiencies
+
+- **Saving Throws.** Charisma and Wisdom.
+- **Skills.** Choose two from Insight, Medicine, Performance, Persuasion, and Religion.
+
+See [Discipline Classes](../../rules/Initiation.md#discipline-classes) for Hit Points, equipment, and class features.
+
+## Associated Ability
+
+**Charisma.** Your force of presence gives your healing, commands, and weapons of light the same authority.
+
+## Favored Weapons
+
+You can use your **Charisma modifier** instead of the usual modifier for both attack and damage rolls with these weapons.
+
+Flail, Glaive, Halberd, Light Hammer, Longbow, Maul, Pike, Shortbow, Warhammer.
+
+## Discipline Rules
+
+All Radiant Dawn techniques are Magical. **Dawn Reach** is 25 feet plus 5 feet per two initiator levels.
+
+- **Essence.** Your pool equals the number of Radiant Dawn techniques you know, capped at the highest tier among them. As a Bonus Action, redistribute unbound points among your prepared maneuvers and known stances that have an Essence effect. Capacity per technique is 1 point at levels 1–5, 2 at 6–11, 3 at 12–17, and 4 at 18–20. On expending a maneuver, its invested points become bound until it is recovered. A stance uses its current allocation. A non-stance effect uses the allocation at initiation. Healing pools cannot be negative.
+- **Sun's Gleam.** When an Essence-compatible Strike lets you make a ranged weapon attack, you can instead make a ranged attack against [Touch Defense](../scarlet-throne/README.md#discipline-rules) within your Dawn Reach, using your Proficiency Bonus plus Strength or Dexterity. It requires no free hand and on a hit deals 1d6 + initiation modifier Force damage, plus the Strike's usual riders. You may choose to deal Gentle Damage with it.
+- **Gentle Damage.** Damage still reduces Hit Points. When it reduces a creature to 0 Hit Points, the creature instead has 1 Hit Point and the Unconscious condition until it regains any Hit Points or a creature uses an Action to wake it. A creature that cannot be knocked Unconscious takes half damage instead.
+- **Purifying Save.** The ally repeats a saving throw it made or could normally make against one ongoing effect that allows repeat saving throws or whose duration is measured in rounds. Use the original save and DC. A success ends the effect on the ally. A failure imposes no additional consequence.
+- **Armaments.** Choose one property for each empowered weapon. Its attacks count as magical. From initiator level 1 choose +1 to attack and damage, 1d4 extra Radiant damage on a hit, or return to the wielder immediately after a Thrown attack. From level 10 you may instead choose +2 to attack and damage, or 2d6 extra Acid, Cold, Fire, Lightning, or Radiant damage on a hit. From level 15 you may instead choose +3 to attack and damage or 3d6 extra damage of one of those types. From level 20 these last options improve to +4 and 4d6 respectively. A numerical bonus does not stack with a similar bonus the weapon already has.
+- **Sunlight Shield.** A shield is an immobile floating panel up to 10 feet square and 1 inch thick, at any angle. It can support weight and gives Total Cover unless an attack or spell can destroy it. It has 1 Hit Point, AC 10, and a damage threshold equal to your initiator level + initiation modifier (minimum 0), which is subtracted from damage that hits the panel. A hit that destroys it passes through with any remaining damage against its original target if the attack roll also hits that target. The shield otherwise follows Wall of Force for what can pass through it. When entering the stance, designate any allies whose effects pass through your shields unhindered.
+- See [Guardian Control](../eternal-guardian/README.md#discipline-rules) for Decree of Torment.
+
+## Tier 1
+
+| Maneuver | Type | Summary |
+| --- | --- | --- |
+| [Dismiss](dismiss.md) | Strike | On a hit, a failed Dexterity save knocks the target Prone and pushes it away. |
+| [Staunching Strike](staunching-strike.md) | Strike | On a hit, divide healing among yourself and nearby allies. Invest Essence to enlarge the pool. |
+| [Bolster](bolster.md) | Counter | When an ally is hit, reduce its incoming damage for 1 round, including the triggering hit. |
+| [Decree of Mercy](decree-of-mercy.md) | Counter | When a creature takes an Action or Bonus Action within your Dawn Reach, the next damaging effect it produces deals Gentle Damage to every recipient instead of its normal damage. Apply this to the triggering effect if it deals damage. |
+| [Spoils of War](spoils-of-war.md) | Stance | Once per round for each ally within your Dawn Reach, when that ally hits with an attack it regains 3 Hit Points. At initiator level 5 add your initiation modifier to the healing. At level 10 add twice your initiation modifier instead. |
+| [The Caged Sun](the-caged-sun.md) | Stance | Redirect your healing inward. Gain 50% more healing and turn excess into Temporary Hit Points. |
+
+## Tier 2
+
+| Maneuver | Type | Summary |
+| --- | --- | --- |
+| [Curate's Strike](curates-strike.md) | Strike | On a hit, either use the healing pool or give an ally within your Dawn Reach a Purifying Save. Divide 2 times your initiation modifier Hit Points of healing among yourself and any allies in your Dawn Reach. |
+| [Decree of Torment](decree-of-torment.md) | Strike | Brand a target so allies can spend the brands to disarm, move, or otherwise control it while attacking. |
+| [Expose Weakness](expose-weakness.md) | Boost | On a hit it deals no damage and attack rolls against the target have Advantage until the end of its next turn. |
+| [Healer's Bane](healers-bane.md) | Counter | Steal an enemy’s healing to redistribute it to allies and damage the intended recipients. |
+| [Witness to Glory](witness-to-glory.md) | Counter | Boost an ally’s Initiative after rolls are revealed and grant it Temporary Hit Points. |
+
+## Tier 3
+
+| Maneuver | Type | Summary |
+| --- | --- | --- |
+| [Disrupt Essence](disrupt-essence.md) | Strike | On a hit, the target must succeed on a Wisdom saving throw or lose access to one feature you know it has for a number of rounds equal to your initiation modifier. Choose a nonspell activated ability, a special sense, or one nonwalking Speed. |
+| [Lifeburst Strike](lifeburst-strike.md) | Strike | On a hit, add 1d6 damage of its type, then either use the healing pool or give one ally within your Dawn Reach a Purifying Save. Divide 3 times your initiation modifier Hit Points of healing among yourself and any allies in your Dawn Reach. |
+| [Decree of Death](decree-of-death.md) | Boost | A damage-free hit marks a creature. The next damaging attack from you or an ally deals 50% more damage. |
+| [Armaments of the Empire](armaments-of-the-empire.md) | Stance | Empower several nearby weapons with selectable magical properties. |
+
+## Tier 4
+
+| Maneuver | Type | Summary |
+| --- | --- | --- |
+| [Shatter Spell](shatter-spell.md) | Strike | Dispel spells and remove curses with a successful attack or a willing target’s touch. |
+| [Lifeburst Imbuement](lifeburst-imbuement.md) | Boost | Choose yourself or one ally within your Dawn Reach. The next time it hits with an attack before the end of its next turn, the hit adds 2d6 damage of the attack’s type. When it hits, use the healing pool. |
+| [Sunstroke](sunstroke.md) | Boost | Extend an ally’s next weapon attack to extreme range. Essence can turn it into an area attack. |
+| [Decree of Silence](decree-of-silence.md) | Counter | Make a nearby caster save or lose its spell, using your weapon damage roll to set the DC. |
+
+## Tier 5
+
+| Maneuver | Type | Summary |
+| --- | --- | --- |
+| [Divide and Conquer](divide-and-conquer.md) | Strike | Deal +3d6 and create an effigy that transfers attacks and effects back to the struck target. |
+| [Decree of Purity](decree-of-purity.md) | Boost | Choose one ally within your Dawn Reach and give it a Purifying Save with a bonus equal to your initiation modifier (minimum +2). You may also use the healing pool. Divide 5 times your initiation modifier Hit Points of healing among yourself and any allies in your Dawn Reach. |
+| [Noblesse Oblige](noblesse-oblige.md) | Counter | When an ally within your Dawn Reach would die or be destroyed, set its Hit Points to 1 instead. Then you may make one weapon attack against an enemy. On a hit, add 3d6 damage of the attack’s type and the ally regains Hit Points equal to the damage dealt. |
+| [Stance of the Sunlight Shield](stance-of-the-sunlight-shield.md) | Stance | Create one Sunlight Shield when you enter. Once per round on your turn you can create another without an action. You can maintain up to your initiation modifier shields (minimum one). |
+
+## Tier 6
+
+| Maneuver | Type | Summary |
+| --- | --- | --- |
+| [Karmic Strike](karmic-strike.md) | Strike | Deal +4d6 and heal allies. Brand the target so its victims can halve incoming damage and reflect some back. |
+| [Path of the Sun](path-of-the-sun.md) | Strike | Lay down a line of sunlight that damages and can blind foes while letting allies move through for free. |
+| [Decree of Freedom](decree-of-freedom.md) | Boost | Let a willing creature move and attack despite hindrances such as paralysis, webs, or Slow. |
+| [King's Castle](kings-castle.md) | Counter | Teleport a willing ally to take your hit, fortify it, and let it counterattack. |
+| [Battle Against the Sun](battle-against-the-sun.md) | Stance | Shine like Daylight and create a line each round that damages enemies and heals allies. |
+
+## Tier 7
+
+| Maneuver | Type | Summary |
+| --- | --- | --- |
+| [Harsh Light of Day](harsh-light-of-day.md) | Strike | Seek hidden enemies, ignore illusory defenses, and end effects that conceal or change the target’s form. |
+| [Awaken the Sleeper](awaken-the-sleeper.md) | Boost | Choose one ally within your Dawn Reach. Until the end of its next turn, it can initiate one maneuver of tier 6 or lower that you know as though it knew and had prepared it. It can use your initiator level and initiation modifier. |
+| [Push the Advantage](push-the-advantage.md) | Counter | When you or an ally within your Dawn Reach reduces an enemy to 0 Hit Points, that character may immediately take one Action without spending a Reaction. Divide 7 times your initiation modifier Hit Points of healing among yourself and any allies in your Dawn Reach. |
+
+## Tier 8
+
+| Maneuver | Type | Summary |
+| --- | --- | --- |
+| [Tyrant's End](tyrants-end.md) | Strike | Deal +6d6, strip damage defenses, and potentially make the target Vulnerable to all damage. |
+| [Decree of Vengeance](decree-of-vengeance.md) | Counter | After an ally is attacked, grant a nearby ally a retaliatory attack or Strike and distribute healing. |
+| [Sun's Zenith](suns-zenith.md) | Stance | Replace invested Essence with an effective investment that grows as you expend maneuvers. |
+
+## Tier 9
+
+| Maneuver | Type | Summary |
+| --- | --- | --- |
+| [Judgement Day](judgement-day.md) | Strike | Deal 50 Radiant damage to enemies, heal allies for 50, and revive allies who died since sunrise. |

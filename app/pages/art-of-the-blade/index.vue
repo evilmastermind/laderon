@@ -1,0 +1,1 @@
+<template><BladeOverviewPage /></template>

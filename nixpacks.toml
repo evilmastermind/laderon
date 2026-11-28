@@ -1,0 +1,18 @@
+# Match the sibling Monstershuffler frontend: pinned Node/pnpm, Nuxt Node server.
+[variables]
+NODE_ENV = "production"
+NIXPACKS_NODE_VERSION = "24"
+NITRO_HOST = "0.0.0.0"
+NITRO_PORT = "3000"
+
+[phases.setup]
+nixPkgs = ["nodejs_24"]
+
+[phases.install]
+cmds = ["npm install --global pnpm@12.14.0", "pnpm install --frozen-lockfile --prod=false"]
+
+[phases.build]
+cmds = ["pnpm build"]
+
+[start]
+cmd = "node .output/server/index.mjs"
