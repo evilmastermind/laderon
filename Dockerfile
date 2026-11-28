@@ -7,6 +7,8 @@ COPY . .
 RUN pnpm exec nuxt prepare && pnpm typecheck && pnpm build
 
 FROM node:24.18.0-bookworm-slim AS runtime
+# Coolify generates HTTP health checks using curl.
+RUN apt-get update && apt-get install -y --no-install-recommends curl && rm -rf /var/lib/apt/lists/*
 ENV NODE_ENV=production NITRO_HOST=0.0.0.0 NITRO_PORT=3000
 WORKDIR /app
 COPY --from=build --chown=node:node /app/.output ./.output
