@@ -21,9 +21,19 @@ You can use your **Wisdom modifier** instead of the usual modifier for both atta
 
 Blowgun, Club, Dagger, Scimitar, Shortsword, Sickle, and Unarmed Strikes.
 
+For ordinary Precision Damage eligibility, use a Finesse weapon (Dagger, Scimitar, or Shortsword) or a Ranged weapon (Blowgun) and meet the positional requirements below. Club, Sickle, and Unarmed Strikes need a technique that expressly permits them to qualify. Using Wisdom for an attack does not change its weapon properties.
+
 ## Discipline Rules
 
+### Starting Benefits and Restrictions
+
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
+
 Techniques marked Magical represent supernatural venom and related effects.
+
+### Technique Reference
+
+These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
 
 - **Drain.** Subtract the indicated amount from the named ability score (minimum 1). Changes to the ability modifier affect D20 Tests and other derived values. Constitution Drain reduces Hit Point maximum by the change in Constitution modifier multiplied by the creature's character level or number of Hit Point Dice. It cannot reduce the maximum below 1. All Steel Serpent Drain ends after a Long Rest or upon receiving Greater Restoration. Poison Immunity prevents Drain and other poison riders of Pranas and Stings. Their weapon damage still applies.
 - **Precision Damage.** This qualifies when the attack meets the positional and weapon requirements for the Rogue's Sneak Attack, even if you do not have Sneak Attack, or when a technique expressly permits it. Apply any damage the granting technique states. A technique that lets you apply your existing Sneak Attack still uses that feature's usual frequency.

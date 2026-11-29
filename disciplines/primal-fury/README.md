@@ -23,7 +23,13 @@ Battleaxe, Greataxe, Greatclub, Greatsword, Handaxe, Longsword, Maul, War Pick, 
 
 ## Discipline Rules
 
+### Starting Benefits and Restrictions
+
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
+
 You can use an Action to Charge and make one melee weapon attack as part of that Action. This gives you a Charge attack to enhance with a Boost when you do not use a Charge Strike.
+
+Follow the movement requirements in the [Charge rule](../../rules/Initiation.md#recurring-campaign-rulings). This Action is available without learning a Charge Strike.
 
 ## Tier 1
 

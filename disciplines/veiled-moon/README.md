@@ -23,7 +23,15 @@ Dagger, Greatsword, Javelin, Longsword, Rapier, Scimitar, Shortsword, Spear, and
 
 ## Discipline Rules
 
+### Starting Benefits and Restrictions
+
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
+
 Veiled Moon's supernatural techniques are Magical. Teleport destinations must be unoccupied spaces you can see unless the technique says otherwise.
+
+### Technique Reference
+
+These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
 
 - **Penumbra Check.** Make a Dexterity (Stealth) check opposed by the effect originator's Wisdom (Perception) check. You must beat its result. If the effect has no creature as its originator, use the effect's save DC instead.
 - **Incorporeal Form.** You can move through creatures and objects as Difficult Terrain. You take 1d10 Force damage if you end your turn inside an object and are moved to the nearest unoccupied space. You have Resistance to Bludgeoning, Piercing, and Slashing damage, and you cannot be Grappled or Restrained by nonmagical physical means. Your worn and carried equipment phases with you.

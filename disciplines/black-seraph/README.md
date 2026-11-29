@@ -23,6 +23,10 @@ Battleaxe, Flail, Glaive, Greataxe, Halberd, Handaxe, Morningstar, Pike.
 
 ## Discipline Rules
 
+### Starting Benefits and Restrictions
+
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
+
 All Black Seraph techniques are Magical. Its Strikes use the attack form named in each entry.
 
 ## Tier 1

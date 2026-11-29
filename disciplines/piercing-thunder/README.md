@@ -21,9 +21,23 @@ You can use your **Strength modifier** instead of the usual modifier for both at
 
 Glaive, Halberd, Javelin, Lance, Pike, Spear, Trident.
 
+Two-Handed weapons remain favored because this discipline supports them. To use one with a Shield or another weapon, you must have an active stance that permits it: [Phalanx Lancer](phalanx-lancer.md) for a Shield, or [Twin Thunder Stance](twin-thunder-stance.md) for two weapons. Favored Weapons alone grants no such permission.
+
 ## Discipline Rules
 
-A **Piercing Thunder weapon** is any weapon on the [Piercing Thunder favored weapons list](#favored-weapons). While in one of this discipline's stances, once on your turn you can retrieve an unattended weapon within reach without an action. Use [Primal Fury's Charge option](../primal-fury/README.md#discipline-rules), [Eternal Guardian's Guardian Control options](../eternal-guardian/README.md#discipline-rules), [Iron Tortoise's Shield Bash](../iron-tortoise/README.md#discipline-rules), and [Scarlet Throne's Touch Defense](../scarlet-throne/README.md#discipline-rules) where referenced.
+### Starting Benefits and Restrictions
+
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
+
+**Stance Retrieval.** While in one of this discipline's stances, once on your turn you can retrieve an unattended weapon within reach without an action. This benefit requires a known, active Piercing Thunder stance.
+
+### Technique Reference
+
+These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
+
+A **Piercing Thunder weapon** is any weapon on the [Piercing Thunder favored weapons list](#favored-weapons).
+
+Use [Primal Fury's Charge option](../primal-fury/README.md#discipline-rules), [Eternal Guardian's Guardian Control options](../eternal-guardian/README.md#discipline-rules), [Iron Tortoise's Shield Bash](../iron-tortoise/README.md#discipline-rules), and [Scarlet Throne's Touch Defense](../scarlet-throne/README.md#discipline-rules) where referenced.
 
 ## Tier 1
 

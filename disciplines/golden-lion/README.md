@@ -23,6 +23,10 @@ Glaive, Greatsword, Halberd, Lance, Longsword, Maul, Pike, Rapier, Scimitar, Sho
 
 ## Discipline Rules
 
+### Starting Benefits and Restrictions
+
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
+
 A technique that moves an ally is optional for that ally, and it must be able to move. If a Golden Lion technique makes an enemy move using its Speed, a permitted Opportunity Attack can trigger as it leaves a creature's reach.
 
 ## Tier 1

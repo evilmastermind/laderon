@@ -21,7 +21,13 @@ You can use your **Dexterity modifier** instead of the usual modifier for both a
 
 Club, Dagger, Light Hammer, Mace, Quarterstaff, Scimitar, Shortsword, Sickle, Whip, and Unarmed Strikes.
 
+For techniques that use two held weapons, wield one in each hand. A Quarterstaff is Versatile and can be used in one hand with its one-handed damage die. The paired-weapons rule below also allows a melee weapon and an Unarmed Strike.
+
 ## Discipline Rules
+
+### Technique Reference
+
+These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
 
 A pair of **paired weapons** is two weapons you wield in different hands, two independently attack-capable natural weapons, or a melee weapon and an Unarmed Strike. An item built for attacking with either end can provide the pair if it can be used that way. The maneuver itself determines how many attacks the pair grants and does not require the Light property unless stated.
 

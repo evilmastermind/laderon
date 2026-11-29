@@ -64,6 +64,15 @@ If your GM allows multiclassing, you may combine your discipline class with othe
 - A discipline prerequisite counts other known maneuvers and stances in that discipline. Meet it when you learn the technique and whenever you initiate it.
 - Prepare up to 2 + your Proficiency Bonus distinct known maneuvers by practicing for 5 minutes. After the practice, regain all expended maneuvers. A Short or Long Rest includes enough time to prepare and recover. Stances are always available if known.
 
+## Reading discipline rules
+
+Each discipline’s **Discipline Rules** separates two kinds of information:
+
+- **Starting Benefits and Restrictions** apply when you acquire the discipline. Some benefits require a known technique, an active stance, or another stated condition; acquiring the discipline does not satisfy those conditions by itself.
+- **Technique Reference** explains attack forms, checks, conditions, ranges, and other effects used by particular techniques. A definition is not an ability you gain. Learn the granting technique, meet its tier and prerequisites, and follow its preparation, activation, and duration rules before using its effect. A reference used by another discipline supplies only the rule it cites, not the source discipline’s starting benefits or restrictions.
+
+For example, Riven Hourglass’s Chronal Haste definition does not grant that benefit at level 1. [Time Skitter](../disciplines/riven-hourglass/time-skitter.md) is a tier-3 Boost, available from initiator level 5, and grants that benefit only when you initiate it. Primal Fury’s starting Charge Action is available without learning a Charge Strike.
+
 ## Discipline abilities
 
 Each discipline has an **associated ability** that reflects how its followers fight. Piercing Thunder relies on Strength to brace and drive a spear. Scarlet Throne relies on Wisdom to read a duelist's guard. Each discipline describes what its ability represents.
@@ -76,7 +85,9 @@ When you attack with a favored weapon of your discipline, you may use that disci
 
 Add your Proficiency Bonus to the attack roll only if you normally would. The rule grants no weapon proficiency or Weapon Mastery and adds no ability modifier to damage that wouldn't normally include one. A favored Unarmed Strike or Shield Bash qualifies for the same substitution on its attack and damage rolls. Saving throws for grappling or shoving and other checks follow their own rules.
 
-For example, a Scarlet Throne disciple can use Wisdom for a Longsword attack and its damage, even when making a regular Attack action.
+Favored Weapons changes the ability modifier used for an attack; it does not change weapon properties, required hands, or a technique’s equipment requirements. A Two-Handed weapon still needs two hands unless an active feature expressly says otherwise. Use a Versatile weapon’s one-handed damage die when your other hand holds a Shield or another weapon, or must remain free. Favoring a weapon does not make it eligible for every technique or stance in the discipline.
+
+For example, a Scarlet Throne disciple can use Wisdom for a Longsword attack and its damage, even when making a regular Attack action. To benefit from Scarlet Einhander, the disciple must wield that Longsword in one hand and no other weapon or Shield.
 
 ## Using techniques
 

@@ -23,14 +23,25 @@ Flail, Glaive, Halberd, Light Hammer, Longbow, Maul, Pike, Shortbow, Warhammer.
 
 ## Discipline Rules
 
-All Radiant Dawn techniques are Magical. **Dawn Reach** is 25 feet plus 5 feet per two initiator levels.
+### Starting Benefits and Restrictions
+
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
+
+All Radiant Dawn techniques are Magical.
 
 - **Essence.** Your pool equals the number of Radiant Dawn techniques you know, capped at the highest tier among them. As a Bonus Action, redistribute unbound points among your prepared maneuvers and known stances that have an Essence effect. Capacity per technique is 1 point at levels 1–5, 2 at 6–11, 3 at 12–17, and 4 at 18–20. On expending a maneuver, its invested points become bound until it is recovered. A stance uses its current allocation. A non-stance effect uses the allocation at initiation. Healing pools cannot be negative.
 - **Sun's Gleam.** When an Essence-compatible Strike lets you make a ranged weapon attack, you can instead make a ranged attack against [Touch Defense](../scarlet-throne/README.md#discipline-rules) within your Dawn Reach, using your Proficiency Bonus plus Strength or Dexterity. It requires no free hand and on a hit deals 1d6 + initiation modifier Force damage, plus the Strike's usual riders. You may choose to deal Gentle Damage with it.
+
+### Technique Reference
+
+These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
+
+**Dawn Reach** is 25 feet plus 5 feet per two initiator levels.
+
 - **Gentle Damage.** Damage still reduces Hit Points. When it reduces a creature to 0 Hit Points, the creature instead has 1 Hit Point and the Unconscious condition until it regains any Hit Points or a creature uses an Action to wake it. A creature that cannot be knocked Unconscious takes half damage instead.
 - **Purifying Save.** The ally repeats a saving throw it made or could normally make against one ongoing effect that allows repeat saving throws or whose duration is measured in rounds. Use the original save and DC. A success ends the effect on the ally. A failure imposes no additional consequence.
-- **Armaments.** Choose one property for each empowered weapon. Its attacks count as magical. From initiator level 1 choose +1 to attack and damage, 1d4 extra Radiant damage on a hit, or return to the wielder immediately after a Thrown attack. From level 10 you may instead choose +2 to attack and damage, or 2d6 extra Acid, Cold, Fire, Lightning, or Radiant damage on a hit. From level 15 you may instead choose +3 to attack and damage or 3d6 extra damage of one of those types. From level 20 these last options improve to +4 and 4d6 respectively. A numerical bonus does not stack with a similar bonus the weapon already has.
-- **Sunlight Shield.** A shield is an immobile floating panel up to 10 feet square and 1 inch thick, at any angle. It can support weight and gives Total Cover unless an attack or spell can destroy it. It has 1 Hit Point, AC 10, and a damage threshold equal to your initiator level + initiation modifier (minimum 0), which is subtracted from damage that hits the panel. A hit that destroys it passes through with any remaining damage against its original target if the attack roll also hits that target. The shield otherwise follows Wall of Force for what can pass through it. When entering the stance, designate any allies whose effects pass through your shields unhindered.
+- **Armaments.** When a technique such as [Armaments of the Empire](armaments-of-the-empire.md) empowers weapons, choose one property for each empowered weapon. These level thresholds determine the available properties; they do not grant the ability to empower a weapon on their own. An empowered weapon's attacks count as magical. From initiator level 1 choose +1 to attack and damage, 1d4 extra Radiant damage on a hit, or return to the wielder immediately after a Thrown attack. From level 10 you may instead choose +2 to attack and damage, or 2d6 extra Acid, Cold, Fire, Lightning, or Radiant damage on a hit. From level 15 you may instead choose +3 to attack and damage or 3d6 extra damage of one of those types. From level 20 these last options improve to +4 and 4d6 respectively. A numerical bonus does not stack with a similar bonus the weapon already has.
+- **Sunlight Shield.** These panels are created by [Stance of the Sunlight Shield](stance-of-the-sunlight-shield.md), not by acquiring the discipline. A shield is an immobile floating panel up to 10 feet square and 1 inch thick, at any angle. It can support weight and gives Total Cover unless an attack or spell can destroy it. It has 1 Hit Point, AC 10, and a damage threshold equal to your initiator level + initiation modifier (minimum 0), which is subtracted from damage that hits the panel. A hit that destroys it passes through with any remaining damage against its original target if the attack roll also hits that target. The shield otherwise follows Wall of Force for what can pass through it. When entering the stance, designate any allies whose effects pass through your shields unhindered.
 - See [Guardian Control](../eternal-guardian/README.md#discipline-rules) for Decree of Torment.
 
 ## Tier 1

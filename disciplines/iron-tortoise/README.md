@@ -19,13 +19,24 @@ See [Discipline Classes](../../rules/Initiation.md#discipline-classes) for Hit P
 
 You can use your **Constitution modifier** instead of the usual modifier for both attack and damage rolls with these weapons.
 
-Battleaxe, Greataxe, Greatsword, Handaxe, Longsword, Mace, War Pick, and Shield Bashes.
+Battleaxe, Handaxe, Longsword, Mace, War Pick, and Shield Bashes.
+
+Use a weapon in one hand so you can keep your Shield donned. A Versatile weapon uses its one-handed damage die while you wield the Shield.
 
 ## Discipline Rules
+
+### Starting Benefits and Restrictions
+
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
 
 You must have Shield training and have a Shield donned to initiate an Iron Tortoise technique. A stance's benefits are suspended while you lack a donned Shield.
 
 - **Shield Bash.** Make a melee attack using Strength and Proficiency Bonus. On a hit, deal 1d4 + your Strength modifier Bludgeoning damage. If you chose Iron Tortoise, you can use Constitution in place of Strength on both rolls. A technique that throws the Shield uses the same modifiers for a ranged attack. After a melee Bash, lose the Shield's AC bonus until the start of your next turn unless a technique says otherwise. This loss does not end your stance. For a returning Shield, loss of the AC bonus lasts until you catch it as part of the maneuver.
+
+### Technique Reference
+
+These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
+
 - **Shield Defense.** Roll 1d20 + your Strength modifier + your Proficiency Bonus + your Shield's current bonus to AC. Apply bonuses that specifically modify the AC granted by the Shield. A Shield Defense roll is a special ability check and does not make an attack.
 - **Challenge.** On its next turn, the affected creature must use its first action that can attack or harm you to do so. If it needs to move into range, it must do so to the extent its Speed permits. Its turn proceeds normally if it cannot reach, target, or otherwise harm you that turn.
 

@@ -23,9 +23,19 @@ Battleaxe, Glaive, Greataxe, Handaxe, Longsword, Morningstar, Shortsword, Sickle
 
 ## Discipline Rules
 
+### Starting Benefits and Restrictions
+
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
+
 All Unquiet Grave techniques are Magical. Use the Glaive statistics for a scythe.
 
-- **Grave Affinity.** When a creature with Grave Affinity would take Necrotic damage, it instead regains Hit Points equal to that damage before Resistance or Immunity. An effect that would magically restore its Hit Points instead deals an equal amount of Radiant damage. Undead normally have Grave Affinity for this discipline unless the GM specifies otherwise. If you know an Unquiet Grave Strike, you can expend a prepared such Strike as an Action to touch a willing creature with Grave Affinity and restore 1d8 Hit Points per tier, bypassing the healing reversal. This special use still expends the Strike.
+**Grave Healing.** If you know an Unquiet Grave Strike, you can expend a prepared such Strike as an Action to touch a willing creature with Grave Affinity and restore 1d8 Hit Points per tier, bypassing the healing reversal. This special use still expends the Strike. Acquiring this discipline does not itself grant you Grave Affinity.
+
+### Technique Reference
+
+These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
+
+- **Grave Affinity.** When a creature with Grave Affinity would take Necrotic damage, it instead regains Hit Points equal to that damage before Resistance or Immunity. An effect that would magically restore its Hit Points instead deals an equal amount of Radiant damage. Undead normally have Grave Affinity for this discipline unless the GM specifies otherwise.
 - **Grave Call.** An Undead uses the Grave Call text when present. A living creature with Grave Affinity, an Undead without Grave Affinity, or a creature the campaign treats as graveblood can opt in or out when initiating the technique. Read each entry to determine whether it replaces or adds to the main effect.
 - **Grave Temporary Hit Points.** Add all Temporary Hit Points granted by this discipline together, to a maximum of half your Hit Point maximum, rounded down. Each grant expires after 1 hour. If you receive ordinary Temporary Hit Points, choose whether to keep the Grave pool or replace it with the new amount, as normal.
 - **Grave Drain.** Each level imposes a −1 penalty on attack rolls, ability checks, and saving throws and reduces Hit Point maximum by 5 (minimum 1), without changing the target's level. All levels from these techniques end when Initiative ends, or after 1 minute outside Initiative.

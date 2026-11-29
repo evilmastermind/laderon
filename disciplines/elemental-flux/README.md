@@ -23,10 +23,19 @@ Dagger, Dart, Handaxe, Javelin, Light Hammer, Scimitar, Shortsword, Spear, and U
 
 ## Discipline Rules
 
+### Starting Benefits and Restrictions
+
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
+
 All Elemental Flux techniques are Magical.
 
-- Choose an **active element** when you prepare maneuvers. Air deals Lightning, Earth deals Acid, Fire deals Fire, and Water deals Cold. You may take an Action to change your active element. An ongoing stance changes with it. Other effects resolve using the element you chose when initiating them.
-- **Animus.** Once you know a Flux maneuver, gain 1 Animus when you roll Initiative. At the start of each of your turns during Initiative, gain another point, or 2 points if you initiated an Elemental Flux maneuver since the start of your previous turn. Unspent points vanish 1 minute after Initiative ends. Normally spend at most 1 + one-seventh of your initiator level, rounded down, on a single maneuver. The entry can override this limit. Use one augmentation system per initiation.
+- **Active Element.** Choose an active element when you prepare maneuvers. Air deals Lightning, Earth deals Acid, Fire deals Fire, and Water deals Cold. You may take an Action to change your active element. An ongoing stance changes with it. Other effects resolve using the element you chose when initiating them.
+- **Animus.** Once you know a Flux maneuver, gain 1 Animus when you roll Initiative. At the start of each of your turns during Initiative, gain another point, or 2 points if you initiated an Elemental Flux maneuver since the start of your previous turn. Unspent points vanish 1 minute after Initiative ends. Normally spend at most 1 + one-seventh of your initiator level, rounded down, on a single maneuver. The entry can override this limit. Use one augmentation system per initiation. Spend Animus only on an augmentation offered by the maneuver you are initiating.
+
+### Technique Reference
+
+These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
+
 - **Flux Ray.** Make a ranged maneuver attack against [Touch Defense](../scarlet-throne/README.md#discipline-rules), using the range and damage of its technique. A ray that deals no weapon damage does not add an ability modifier to damage unless the entry says otherwise.
 - **Flux Dispelling DC.** For a spell, use 10 + its spell level. For a similar ability, use its save DC if given, otherwise 10 + source Proficiency Bonus + its relevant ability modifier. Treat a nonspell ability's effective level as the source's Proficiency Bonus for healing or damage.
 - **Burning.** A creature takes 1d6 Fire damage at the start of each of its turns for the listed duration. It or a creature within 5 feet can use an Action to extinguish it. Immersion also ends ordinary flames.

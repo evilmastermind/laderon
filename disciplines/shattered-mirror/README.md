@@ -23,7 +23,19 @@ Club, Dagger, Greatsword, Light Hammer, Longsword, Mace, Rapier, Scimitar, Short
 
 ## Discipline Rules
 
-All Shattered Mirror techniques are Magical. For a **Mirrorcraft check**, make an Intelligence check, adding your Proficiency Bonus if you are proficient with your chosen Glassblower's Tools, Painter's Supplies, or Potter's Tools. Choose one set of tools when you first learn a technique from this discipline. You do not need to draw or carry the tools to make this check in combat.
+### Starting Benefits and Restrictions
+
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
+
+All Shattered Mirror techniques are Magical.
+
+**Mirrorcraft Tools.** When you first learn a Shattered Mirror technique, choose Glassblower’s Tools, Painter’s Supplies, or Potter’s Tools for your Mirrorcraft checks. This choice does not grant tool proficiency.
+
+### Technique Reference
+
+These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
+
+For a **Mirrorcraft check**, make an Intelligence check, adding your Proficiency Bonus if you are proficient with your chosen Glassblower's Tools, Painter's Supplies, or Potter's Tools. You do not need to draw or carry the tools to make this check in combat.
 
 **Mirror Reach** is 25 feet plus 5 feet per two initiator levels. For linked effects that duplicate, swap, or share a spell, the original source retains Concentration and the original effect retains its normal end conditions. Duplicated or redirected effects do not trigger the same duplication or redirection again.
 

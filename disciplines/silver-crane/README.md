@@ -23,6 +23,10 @@ Javelin, Light Hammer, Longbow, Maul, Shortbow, Spear, Warhammer.
 
 ## Discipline Rules
 
+### Starting Benefits and Restrictions
+
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
+
 All Silver Crane techniques are Magical.
 
 **Spirit targeting.** A Silver Crane Strike can target a creature with Incorporeal Movement or Incorporeal Form as if corporeal. If you can detect a creature in the Border Ethereal, you can strike it across the planar boundary. To target a creature possessing a host, make the attack against the host's AC. On a hit, apply the attack's damage and riders to the possessing creature instead. The host takes none of the attack's effects.

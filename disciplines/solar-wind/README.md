@@ -23,11 +23,19 @@ Shortbow, Longbow, Hand Crossbow, Light Crossbow, Heavy Crossbow, Sling, firearm
 
 ## Discipline Rules
 
+### Starting Benefits and Restrictions
+
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
+
 A ranged weapon attack in a Solar Wind technique includes a ranged attack made using the Thrown property.
 
 When you first learn a Solar Wind technique, choose your **Solar Wind damage type**. Choose Fire (Solar Wind), Cold (Glacial Frost), Acid (Virulent Spray), or Lightning (Oncoming Storm). This selection applies only to effects explicitly labeled as your Solar Wind damage type. The GM may grant access to additional variants through campaign training. Choose one of your available variants whenever you prepare maneuvers.
 
-**Ricochet.** Make one ranged weapon attack roll against the first target. After each hit, you may compare the same roll to another creature's AC. Each subsequent target must be within 20 feet of the last one, with a clear path from that target to the next. The chain ends on a miss or after reaching the technique's target limit. Each target can be attacked only once by the technique. Roll damage separately for each hit. A single-attack effect applies only once. You expend one piece of ammunition or throw one weapon for the entire chain.
+### Technique Reference
+
+These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
+
+**Ricochet.** Use this procedure only for a technique that calls for Ricochet, such as [Solar Reflection](solar-reflection.md). Make one ranged weapon attack roll against the first target. After each hit, you may compare the same roll to another creature's AC. Each subsequent target must be within 20 feet of the last one, with a clear path from that target to the next. The chain ends on a miss or after reaching the technique's target limit. Each target can be attacked only once by the technique. Roll damage separately for each hit. A single-attack effect applies only once. You expend one piece of ammunition or throw one weapon for the entire chain.
 
 ## Tier 1
 

@@ -23,12 +23,23 @@ Flail, Greatsword, Longsword, Rapier, Spear, Unarmed Strikes, and weapons create
 
 ## Discipline Rules
 
-All Sleeping Goddess techniques are Magical psionic effects. **Dream Reach** is 25 feet plus 5 feet per two initiator levels. A **Psionic Discipline check** is a Wisdom (Insight) check.
+### Starting Benefits and Restrictions
+
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
+
+All Sleeping Goddess techniques are Magical psionic effects.
 
 - **Power Points.** Your pool equals the highest tier of Sleeping Goddess technique you know, plus 1 for each additional Sleeping Goddess technique you know. Both maneuvers and stances count. If you have another compatible Power Point pool, add these points to it. Restore spent points on a Long Rest. On one maneuver you can spend at most 1 + one-quarter of your initiator level, rounded down, to a maximum of 6. The selected augmentation is part of initiating the maneuver. If a maneuver lists multiple benefits, the points spent on it count toward all listed thresholds unless the entry says otherwise. The usual limit of one augmentation system applies.
-- **Standard strike augmentation.** Add 1d6 damage of the attack's type per Power Point and increase that Strike's saving throw DC by 1 per two points.
 - **Psionic Focus.** You are focused when you finish a Short or Long Rest. You can take an Action to focus again. If a technique offers a Psionic Focus option, you may expend your Focus for it when you initiate the technique, or at the other time the entry specifies. You can spend points and use Focus in the same technique. You cannot bank extra instances of Focus.
-- **Soul's Blade.** A conjured blade is a magical version of its weapon form. It has the listed enchantment bonus to attack and damage and lasts a number of rounds equal to your initiator level. A blade that leaves your grasp vanishes at the end of your next turn unless reclaimed. You can have more than one blade at once, up to the number you can hold.
+
+### Technique Reference
+
+These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
+
+**Dream Reach** is 25 feet plus 5 feet per two initiator levels. A **Psionic Discipline check** is a Wisdom (Insight) check.
+
+- **Standard strike augmentation.** Use this only when a Strike’s Power Points entry calls for it. Add 1d6 damage of the attack's type per Power Point and increase that Strike's saving throw DC by 1 per two points.
+- **Soul's Blade.** A blade is created only by a technique such as [Call the Soul’s Blade](call-the-souls-blade.md). A conjured blade is a magical version of its weapon form. It has the listed enchantment bonus to attack and damage and lasts a number of rounds equal to your initiator level. A blade that leaves your grasp vanishes at the end of your next turn unless reclaimed. You can have more than one blade at once, up to the number you can hold.
 - **Fear scale.** From strongest to weakest, the steps are Panicked, Frightened, Shaken, and no condition. Use the [Eternal Guardian definitions](../eternal-guardian/README.md#discipline-rules).
 - See [Radiant Dawn's Armaments](../radiant-dawn/README.md#discipline-rules), [Elemental Flux's Entangled and Flux Dispelling DC](../elemental-flux/README.md#discipline-rules), [Scarlet Throne's Touch Defense](../scarlet-throne/README.md#discipline-rules), [Steel Serpent's Drain](../steel-serpent/README.md#discipline-rules), and [Eternal Guardian's Guardian Control](../eternal-guardian/README.md#discipline-rules) where referenced.
 

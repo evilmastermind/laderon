@@ -23,9 +23,17 @@ Blowgun, Hand Crossbow, Heavy Crossbow, Light Crossbow, Longbow, Shortbow, Sling
 
 ## Discipline Rules
 
-While in a Tempest Gale stance you can pick up unattended ammunition and weapons within reach once on your turn without using an action.
+### Starting Benefits and Restrictions
 
-**Gale Control.** Make a Dexterity (Sleight of Hand) check against 10 + the target's Proficiency Bonus + the higher of its Strength and Dexterity modifiers. Take Disadvantage if the target was at long range. You need a ranged weapon and a clear path to the target. Follow the technique's existing attack timing and expend ammunition only if the technique requires a separate shot or gives no triggering shot. If your check succeeds, apply the chosen effect.
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
+
+**Stance Retrieval.** While in a Tempest Gale stance you can pick up unattended ammunition and weapons within reach once on your turn without using an action. This benefit requires a known, active Tempest Gale stance.
+
+### Technique Reference
+
+These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
+
+**Gale Control.** Attempt this only when a technique grants a Gale Control attempt. Make a Dexterity (Sleight of Hand) check against 10 + the target's Proficiency Bonus + the higher of its Strength and Dexterity modifiers. Take Disadvantage if the target was at long range. You need a ranged weapon and a clear path to the target. Follow the technique's existing attack timing and expend ammunition only if the technique requires a separate shot or gives no triggering shot. If your check succeeds, apply the chosen effect.
 
 - **Push** moves the target 5 feet directly away from you, plus 5 feet per 5 by which your check exceeds the DC.
 - **Knockdown** gives the target the Prone condition.

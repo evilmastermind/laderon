@@ -23,9 +23,19 @@ Dagger, Flail, Light Hammer, Maul, Scimitar, Shortsword, Warhammer.
 
 ## Discipline Rules
 
-All Riven Hourglass techniques are Magical. A **Time Focus check** is a Wisdom (Insight) check. Techniques that use Touch Defense follow the [Scarlet Throne rule](../scarlet-throne/README.md#discipline-rules).
+### Starting Benefits and Restrictions
 
-**Chronal Haste.** Add 30 feet to each of your Speeds, gain +1 to attack rolls, AC, and Dexterity saves, and make one extra weapon attack whenever you take the Attack action on your turn. Multiple sources of Chronal Haste do not stack. Ending Chronal Haste does not impose the spell Haste's lethargy.
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
+
+All Riven Hourglass techniques are Magical.
+
+### Technique Reference
+
+These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
+
+A **Time Focus check** is a Wisdom (Insight) check. Techniques that use Touch Defense follow the [Scarlet Throne rule](../scarlet-throne/README.md#discipline-rules).
+
+**Chronal Haste.** This benefit is granted by techniques such as [Time Skitter](time-skitter.md) and [Sand-Bearer’s Swiftness](sand-bearers-swiftness.md), for their listed duration. While it applies, add 30 feet to each of your Speeds, gain +1 to attack rolls, AC, and Dexterity saves, and make one extra weapon attack whenever you take the Attack action on your turn. Multiple sources of Chronal Haste do not stack. Ending Chronal Haste does not impose the spell Haste's lethargy.
 
 **Time outside time.** To track Temporal Dilation, count the vanished creature's normal places in Initiative, even though it takes no turns. When the last counted place comes up, it returns at the end of that place in the order.
 

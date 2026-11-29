@@ -21,7 +21,13 @@ You can use your **Dexterity modifier** instead of the usual modifier for both a
 
 Club, Dagger, Light Hammer, Mace, Quarterstaff, Shortsword, Sickle, and Unarmed Strikes.
 
+Keep a hand free and gain no benefit from a Shield to use [Iron Hand Stance](iron-hand-stance.md). If you attack with a Quarterstaff while keeping that hand free, use its one-handed damage die.
+
 ## Discipline Rules
+
+### Technique Reference
+
+These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
 
 A **Broken Blade attack** uses an Unarmed Strike or a weapon on the [Broken Blade favored weapons list](#favored-weapons). A natural weapon qualifies if the feature granting it lets you use it for an Unarmed Strike. A **damaging Unarmed Strike** uses the Damage option of Unarmed Strike.
 

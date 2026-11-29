@@ -19,11 +19,21 @@ See [Discipline Classes](../../rules/Initiation.md#discipline-classes) for Hit P
 
 You can use your **Wisdom modifier** instead of the usual modifier for both attack and damage rolls with these weapons.
 
-Dagger, Greatsword, Javelin, Longsword, Pike, Rapier, Scimitar, Shortsword, Spear.
+Dagger, Javelin, Longsword, Rapier, Scimitar, Shortsword, Spear.
+
+These weapons can all be wielded in one hand for [Scarlet Einhander](scarlet-einhander.md). A Versatile weapon uses its one-handed damage die in that stance. You cannot wield a Shield or a second weapon when initiating any Scarlet Throne technique.
 
 ## Discipline Rules
 
-To initiate a Scarlet Throne technique you must wield a melee weapon and cannot wield a Shield or a second weapon.
+### Starting Benefits and Restrictions
+
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
+
+To initiate a Scarlet Throne technique you must wield a melee weapon and cannot wield a Shield or a second weapon. A single weapon wielded in two hands is allowed by this general rule, but [Scarlet Einhander](scarlet-einhander.md) requires wielding it in one hand.
+
+### Technique Reference
+
+These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
 
 **Touch Defense.** For a technique that bypasses armor, use 10 + the target's Dexterity modifier, plus AC bonuses from spells, magical protection other than armor and Shields, and cover. Unarmored Defense applies if it would give a higher result. Ignore AC granted by worn armor, natural armor, and Shields.
 

@@ -23,7 +23,15 @@ Dagger, Greatsword, Javelin, Longsword, Pike, Rapier, Scimitar, Shortsword, Spea
 
 ## Discipline Rules
 
+### Starting Benefits and Restrictions
+
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
+
 All Cursed Razor techniques are Magical. A creature immune to curses ignores the riders of curse techniques, but their weapon damage still applies.
+
+### Technique Reference
+
+These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
 
 - **Cursed.** This campaign condition has no inherent effect. Techniques interact with it as specified. Successive applications add their duration to the existing duration. Remove Curse ends the condition and associated curse riders. Spells that impose a curse, such as Bestow Curse, apply this condition for the spell's duration.
 - **Far Curse Range.** 100 feet plus 10 feet per initiator level.

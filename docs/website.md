@@ -30,7 +30,7 @@ Images live in `public/images/`: the landscape hero is 1536 pixels wide; discipl
 
 References inspected: `../monstershuffler/mise.toml`, `packages/frontend/package.json`, `packages/frontend/nuxt.config.ts`, and `docs/operations/coolify.md`. That checkout has no frontend Dockerfile, Nixpacks file or GitHub Actions pipeline to copy verbatim. This repository adapts its pinned toolchain, independent frontend build and Nitro Node server conventions. Its monorepo contract builds, backend release jobs and database services do not apply here.
 
-Create a separate application on the same Hetzner server as Monstershuffler. This site needs its own domain and resource; it does not share the existing frontend's container or port mapping.
+Create a separate application on the same Hetzner server as Monstershuffler. This site has its own application and route; it does not share the existing frontend's container or port mapping. A temporary IP-based address can be used before adding a domain.
 
 The Dockerfile option below is the locally verified path and pins Node 24.18.0 exactly. The Nixpacks configuration is also provided for the workflow used by the sibling frontend; its resolved Node patch version must be checked in Coolify.
 
@@ -45,13 +45,13 @@ The Dockerfile option below is the locally verified path and pins Node 24.18.0 e
 
 ### Dockerfile (verified locally)
 
-Choose **Dockerfile**, base directory `/`, Dockerfile `/Dockerfile`, internal port 3000. The multistage image includes the built content database and runs as the non-root Node user. Alternatively choose Docker Compose and `deploy/coolify/compose.yml`; the build context is `.` because Coolify uses the repository root as its project directory, matching Monstershuffler's convention. Assign the domain only to `laderon` on port 3000. No host port binding is necessary.
+Choose **Dockerfile**, base directory `/`, Dockerfile `/Dockerfile`, internal port 3000. Leave the Coolify dashboard Healthcheck disabled to preserve the image's Node-based `HEALTHCHECK`. The dashboard HTTP check overrides that instruction and requires curl or wget inside the final image. The multistage image includes the built content database and runs as the non-root Node user. Alternatively choose Docker Compose and `deploy/coolify/compose.yml`; the build context is `.` because Coolify uses the repository root as its project directory, matching Monstershuffler's convention. Assign the domain only to `laderon` on port 3000. No host port binding is necessary.
 
-No external database, secrets or persistent volumes are required. Nuxt Content packages its generated database in the production output; content changes rebuild and redeploy the application. No live Coolify resource has been created or changed by this implementation.
+No external database, secrets or persistent volumes are required. Nuxt Content packages its generated database in the production output; content changes rebuild and redeploy the application. The live Coolify deployment is recorded below.
 
 ## Private access
 
-The site is intended for the campaign group. It sends `noindex, nofollow` and disallows crawling in `robots.txt`. These discourage indexing; they do not restrict access. Before deploying to a public domain, configure authentication at the reverse proxy or keep the application on a private network. No accounts or shared password have been configured in this repository.
+The site is intended for the campaign group and is currently publicly reachable without a password at the HTTPS address below. It sends `noindex, nofollow` and disallows crawling in `robots.txt`. These discourage indexing; they do not restrict access. Before deploying to a public domain, configure authentication at the reverse proxy or keep the application on a private network. No accounts or shared password have been configured in this repository.
 
 Deployment references: [Coolify Nixpacks](https://coolify.io/docs/applications/builds/nixpacks/overview), [Node version selection](https://coolify.io/docs/applications/builds/nixpacks/node-versioning), and [pnpm install options](https://pnpm.io/cli/install). The Nixpacks install explicitly includes development dependencies because fonts, icons and build-time tools are required during compilation.
 
@@ -64,4 +64,26 @@ Deployment references: [Coolify Nixpacks](https://coolify.io/docs/applications/b
 - Homepage, library, initiation and discipline pages passed automated WCAG A/AA checks at desktop and phone sizes. Desktop and phone screenshots were visually reviewed.
 - The consolidated overview, legacy URL redirect, prominent initiation button, and default Overview & rules tab passed desktop and phone checks.
 - Screenshots: `artifacts/overview-desktop.png`, `artifacts/overview-phone.png`, `artifacts/home-desktop.png`, `artifacts/home-phone.png`, and the corresponding discipline, technique and initiation captures. Artwork overview: `artifacts/artwork-contact-sheet.png`.
-- Coolify deployment and the Nixpacks image have not been executed. Configure private access before public-domain deployment.
+- The Nixpacks image has not been executed. The Dockerfile deployment is live and was verified as recorded below.
+
+
+## Live deployment (2026-11-28)
+
+- Site: https://laderon.monstershuffler.com
+- Coolify: https://coolify.monstershuffler.com
+- Project: Laderon (`650ynzexpfumtrxthjbhnh1i`), production environment.
+- Application: Laderon (`ifzzclqrjkg67fkgtqcnakvg`).
+- Server: the existing Hetzner/Coolify host (`x8kocwcgg408okowks4sk44w`). Existing Monstershuffler applications were left unchanged.
+- Source: https://github.com/evilmastermind/laderon, branch `main`.
+- Verified revision: `b351c5bfc2ba53c0acae4daa6705145113699513`.
+- Successful HTTPS deployment: `ipmqf0yz8s525wsvksvtw3rm`.
+- Build pack: Dockerfile, `/Dockerfile`, internal port 3000, no host port mapping. The proxy routes `laderon.monstershuffler.com` to this application. The old IP route has been removed.
+- Health: `running:healthy`. The image's Node `HEALTHCHECK` probes `/api/health`; the Coolify dashboard HTTP override is disabled.
+- Updates: use Deploy in Coolify to fetch and deploy `main`. Automatic deployment on GitHub push is not configured.
+- Live verification: homepage, overview, initiation and a discipline returned 200. Desktop and phone browser checks passed, including filters, technique search, global search, default rules tab, legacy overview redirect and WebP delivery. No browser exceptions were recorded. `/api/health` returned `{"status":"ok"}`. The existing Monstershuffler frontend also returned 200.
+- HTTPS uses a verified Let's Encrypt certificate, with renewal managed by Coolify/Traefik. The observed certificate expires on 2027-02-26. HTTP requests permanently redirect (301) to HTTPS, preserving paths and query strings. TLS 1.3 was verified, and the former HTTP IP route returns 404. Authentication is not enabled; `noindex` and `robots.txt` discourage indexing but do not restrict visitors.
+- The Coolify API credential remains in the ignored local `.env.coolify`; it is excluded from Git and Docker build contexts.
+
+### DNS and certificate issuance
+
+The domain's A record resolves to `178.156.151.42` on all four authoritative nameservers. The first certificate requests failed because a Let's Encrypt secondary validation resolver still saw NXDOMAIN after the record was created. This PC also held a negative DNS cache entry; `resolvectl flush-caches` restored local resolution. After DNS was consistent, restarting only Laderon retriggered certificate issuance successfully. No shared proxy configuration or other application was changed.

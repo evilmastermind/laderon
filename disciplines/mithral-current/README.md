@@ -21,7 +21,13 @@ You can use your **Dexterity modifier** instead of the usual modifier for both a
 
 Dagger, Glaive, Greatsword, Halberd, Longsword, Pike, Rapier, Scimitar, Shortsword, Spear, Whip.
 
+Two-Handed weapons are allowed. To gain a Quick Draw benefit, the weapon must start sheathed or in the nonthreatening ready position described below; being favored does not satisfy that requirement.
+
 ## Discipline Rules
+
+### Technique Reference
+
+These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
 
 - **Quick Draw.** When using a technique that refers to it, you can draw one sheathed weapon as part of that technique, even outside your turn. A spear held with the point down or a similar weapon held in a clearly nonthreatening ready position counts as sheathed. You must have assumed that posture as you would sheathe a weapon. Use that weapon for the technique's attacks.
 - **Dance check.** Make a Charisma (Performance) check. For a **Dance Trip**, the DC is 10 + the target's Proficiency Bonus + the higher of its Strength and Dexterity modifiers. On success the target has the Prone condition. It must be no more than one size larger than you.

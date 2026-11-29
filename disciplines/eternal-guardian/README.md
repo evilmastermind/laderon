@@ -23,7 +23,15 @@ Glaive, Greatclub, Greatsword, Halberd, Longsword, Maul, Pike, Warhammer.
 
 ## Discipline Rules
 
+### Starting Benefits and Restrictions
+
+These rules apply when you acquire this discipline. Benefits with a stated condition apply only while that condition is met.
+
 All Eternal Guardian techniques are Magical. Curses use the [Cursed condition](../cursed-razor/README.md#discipline-rules), including its interaction with curse immunity.
+
+### Technique Reference
+
+These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
 
 - **Shaken.** The creature has Disadvantage on attack rolls and ability checks. A creature immune to Frightened ignores Shaken. This condition does not restrict movement.
 - **Panic.** The creature is Frightened of you. While Panicked it must move away from you by the safest available route and take the Dash action if doing so helps it escape.
