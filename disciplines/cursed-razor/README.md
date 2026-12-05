@@ -36,7 +36,6 @@ These entries explain terms used by techniques. They apply only when a technique
 - **Cursed.** This campaign condition has no inherent effect. Techniques interact with it as specified. Successive applications add their duration to the existing duration. Remove Curse ends the condition and associated curse riders. Spells that impose a curse, such as Bestow Curse, apply this condition for the spell's duration.
 - **Far Curse Range.** 100 feet plus 10 feet per initiator level.
 - **Curse Contest DC.** 10 + the target's Proficiency Bonus + its Charisma modifier.
-- **Touch Defense.** Use the [Scarlet Throne rule](../scarlet-throne/README.md#discipline-rules).
 
 ## Tier 1
 
@@ -55,7 +54,7 @@ These entries explain terms used by techniques. They apply only when a technique
 | --- | --- | --- |
 | [Mockery](mockery.md) | Strike | On a hit, add 1d6 damage of the attack’s type, or 3d6 if the target is already Cursed. |
 | [Torment the Weak](torment-the-weak.md) | Strike | On a hit, add 1d6 damage of the attack’s type. If the target is already Cursed, it also takes 1d6 damage of that type at the start of each of its turns for a number of rounds equal to your initiation modifier. |
-| [Murderous Spite](murderous-spite.md) | Boost | Until the start of your next turn, your next melee attack against a Cursed creature uses its Touch Defense in place of its AC. |
+| [Murderous Spite](murderous-spite.md) | Boost | Until the start of your next turn, your next melee attack against a Cursed creature has Advantage. |
 | [Bad Karma](bad-karma.md) | Counter | When a creature targets you with an attack, spell, maneuver, or other ability, it must make a Wisdom saving throw. On a failure it becomes Cursed and takes a −4 penalty to D20 Tests for 1d4 rounds. |
 | [Word of Retribution](word-of-retribution.md) | Counter | When a Cursed creature damages you, make an Intelligence (Arcana) check against its Curse Contest DC. On a success, the creature takes Force damage equal to the damage it dealt to you. This damage ignores Resistance, Immunity, and other damage reduction. |
 

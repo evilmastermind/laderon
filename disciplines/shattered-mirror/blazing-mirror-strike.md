@@ -17,4 +17,4 @@ Tier 4 Strike
 
 ## Effect
 
-Make a melee weapon attack against Touch Defense. On a hit, the target must succeed on a Constitution saving throw or have the Blinded condition for a number of rounds equal to your initiator level.
+Make a melee weapon attack with Advantage. On a hit, the target must succeed on a Constitution saving throw or have the Blinded condition for a number of rounds equal to your initiator level.

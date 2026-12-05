@@ -17,4 +17,4 @@ Tier 7 Strike
 
 ## Effect
 
-Make a melee maneuver attack against one creature, using its Touch Defense. On a hit it disappears for 1d4 rounds, or 1 round if it succeeds on a Wisdom saving throw. While gone, it takes no turns, cannot be affected, and experiences no passage of time. It returns in its original space or the nearest unoccupied space in the same state and orientation.
+Make a melee maneuver attack with Advantage against one creature. On a hit it disappears for 1d4 rounds, or 1 round if it succeeds on a Wisdom saving throw. While gone, it takes no turns, cannot be affected, and experiences no passage of time. It returns in its original space or the nearest unoccupied space in the same state and orientation.

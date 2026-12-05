@@ -39,7 +39,7 @@ For a **Mirrorcraft check**, make an Intelligence check, adding your Proficiency
 
 **Mirror Reach** is 25 feet plus 5 feet per two initiator levels. For linked effects that duplicate, swap, or share a spell, the original source retains Concentration and the original effect retains its normal end conditions. Duplicated or redirected effects do not trigger the same duplication or redirection again.
 
-Use the existing [Cursed](../cursed-razor/README.md#discipline-rules), [Touch Defense](../scarlet-throne/README.md#discipline-rules), and [Incorporeal Form](../veiled-moon/README.md#discipline-rules) rules where referenced.
+Use the existing [Cursed](../cursed-razor/README.md#discipline-rules) and [Incorporeal Form](../veiled-moon/README.md#discipline-rules) rules where referenced.
 
 ## Tier 1
 
@@ -75,7 +75,7 @@ Use the existing [Cursed](../cursed-razor/README.md#discipline-rules), [Touch De
 
 | Maneuver | Type | Summary |
 | --- | --- | --- |
-| [Blazing Mirror Strike](blazing-mirror-strike.md) | Strike | Make a melee weapon attack against Touch Defense. On a hit, the target must succeed on a Constitution saving throw or have the Blinded condition for a number of rounds equal to your initiator level. |
+| [Blazing Mirror Strike](blazing-mirror-strike.md) | Strike | Make a melee weapon attack with Advantage. On a hit, the target must succeed on a Constitution saving throw or have the Blinded condition for a number of rounds equal to your initiator level. |
 | [Fetch’s Wrath](fetchs-wrath.md) | Strike | Teleport to an unoccupied space you can see within 100 feet plus 10 feet per initiator level, then make a melee weapon attack. You can make the attack before teleporting instead. On a hit, add 4d6 damage of its type. |
 | [Carnival Swap](carnival-swap.md) | Boost | When you next hit a creature this turn, choose one ongoing magical effect on it and one on yourself. Swap the effects. Each transfer lasts for a number of rounds equal to your initiation modifier or until the original effect ends, whichever comes first. |
 | [Doppleganger Waltz](doppleganger-waltz.md) | Counter | When an enemy within your Mirror Reach moves, use this Reaction. Whenever it moves from then until the start of your next turn, you can move immediately afterward by an equal distance, up to your Speed each time and three times your highest Speed total. The movement provokes Opportunity Attacks normally. |

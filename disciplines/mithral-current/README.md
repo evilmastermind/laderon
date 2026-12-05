@@ -32,7 +32,7 @@ These entries explain terms used by techniques. They apply only when a technique
 - **Quick Draw.** When using a technique that refers to it, you can draw one sheathed weapon as part of that technique, even outside your turn. A spear held with the point down or a similar weapon held in a clearly nonthreatening ready position counts as sheathed. You must have assumed that posture as you would sheathe a weapon. Use that weapon for the technique's attacks.
 - **Dance check.** Make a Charisma (Performance) check. For a **Dance Trip**, the DC is 10 + the target's Proficiency Bonus + the higher of its Strength and Dexterity modifiers. On success the target has the Prone condition. It must be no more than one size larger than you.
 - **Silver-Marked.** A hit with a silvered weapon deals 50 percent more damage to a Silver-Marked creature, rounding down after adding the damage components. This is separate from the Vulnerability rule. Repeated applications of Silver-Marked do not stack.
-- For Charge and Touch Defense, see [Primal Fury](../primal-fury/README.md#discipline-rules) and [Scarlet Throne](../scarlet-throne/README.md#discipline-rules).
+- For Charge, see [Primal Fury](../primal-fury/README.md#discipline-rules).
 
 ## Tier 1
 
@@ -105,7 +105,7 @@ These entries explain terms used by techniques. They apply only when a technique
 | Maneuver | Type | Summary |
 | --- | --- | --- |
 | [Mithral Wave](mithral-wave.md) | Strike | If you Quick Draw, you may choose a target within 25 feet plus 5 feet per two initiator levels instead of within reach. On a hit, add 14d6 damage of the attack’s type. |
-| [Riptide Slice](riptide-slice.md) | Strike | If you Quick Draw, use the target’s Touch Defense instead of its AC. On a hit, add 12d6 damage of the attack’s type. |
+| [Riptide Slice](riptide-slice.md) | Strike | If you Quick Draw, the attack has Advantage. On a hit, add 12d6 damage of the attack’s type. |
 | [Mithral Lightning Stance](mithral-lightning-stance.md) | Stance | Add 10 feet to each of your Speeds and gain +6 AC against Opportunity Attacks. Your weapon attacks count as silvered and ignore damage mitigation. After a creature makes an Opportunity Attack against you, you may make a melee attack against it if it is within reach, without an action. |
 
 ## Tier 9

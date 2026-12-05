@@ -17,4 +17,4 @@ Tier 2 Strike
 
 ## Effect
 
-Make a melee weapon attack using the target’s Touch Defense instead of its AC.
+Make a melee weapon attack with Advantage.

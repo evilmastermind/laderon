@@ -41,7 +41,7 @@ These entries explain terms used by techniques. They apply only when a technique
 - **Standard strike augmentation.** Use this only when a Strike’s Power Points entry calls for it. Add 1d6 damage of the attack's type per Power Point and increase that Strike's saving throw DC by 1 per two points.
 - **Soul's Blade.** A blade is created only by a technique such as [Call the Soul’s Blade](call-the-souls-blade.md). A conjured blade is a magical version of its weapon form. It has the listed enchantment bonus to attack and damage and lasts a number of rounds equal to your initiator level. A blade that leaves your grasp vanishes at the end of your next turn unless reclaimed. You can have more than one blade at once, up to the number you can hold.
 - **Fear scale.** From strongest to weakest, the steps are Panicked, Frightened, Shaken, and no condition. Use the [Eternal Guardian definitions](../eternal-guardian/README.md#discipline-rules).
-- See [Radiant Dawn's Armaments](../radiant-dawn/README.md#discipline-rules), [Elemental Flux's Entangled and Flux Dispelling DC](../elemental-flux/README.md#discipline-rules), [Scarlet Throne's Touch Defense](../scarlet-throne/README.md#discipline-rules), [Steel Serpent's Drain](../steel-serpent/README.md#discipline-rules), and [Eternal Guardian's Guardian Control](../eternal-guardian/README.md#discipline-rules) where referenced.
+- See [Radiant Dawn's Armaments](../radiant-dawn/README.md#discipline-rules), [Elemental Flux's Entangled and Flux Dispelling DC](../elemental-flux/README.md#discipline-rules), [Steel Serpent's Drain](../steel-serpent/README.md#discipline-rules), and [Eternal Guardian's Guardian Control](../eternal-guardian/README.md#discipline-rules) where referenced.
 
 ## Tier 1
 

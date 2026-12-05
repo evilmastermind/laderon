@@ -17,4 +17,4 @@ Tier 2 Strike
 
 ## Effect
 
-Make a ranged maneuver attack against one creature within 25 feet plus 5 feet per two initiator levels, using its Touch Defense. On a hit, deal 2d6 + your initiation modifier Force damage. The target makes a Constitution saving throw. On a failure it has the Poisoned condition for 1 minute. On a success it has the condition until the end of its next turn.
+Make a ranged maneuver attack with Advantage against one creature within 25 feet plus 5 feet per two initiator levels. On a hit, deal 2d6 + your initiation modifier Force damage. The target makes a Constitution saving throw. On a failure it has the Poisoned condition for 1 minute. On a success it has the condition until the end of its next turn.

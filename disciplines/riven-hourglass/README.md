@@ -33,7 +33,7 @@ All Riven Hourglass techniques are Magical.
 
 These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
 
-A **Time Focus check** is a Wisdom (Insight) check. Techniques that use Touch Defense follow the [Scarlet Throne rule](../scarlet-throne/README.md#discipline-rules).
+A **Time Focus check** is a Wisdom (Insight) check.
 
 **Chronal Haste.** This benefit is granted by techniques such as [Time Skitter](time-skitter.md) and [Sand-Bearer’s Swiftness](sand-bearers-swiftness.md), for their listed duration. While it applies, add 30 feet to each of your Speeds, gain +1 to attack rolls, AC, and Dexterity saves, and make one extra weapon attack whenever you take the Attack action on your turn. Multiple sources of Chronal Haste do not stack. Ending Chronal Haste does not impose the spell Haste's lethargy.
 
@@ -54,7 +54,7 @@ A **Time Focus check** is a Wisdom (Insight) check. Techniques that use Touch De
 
 | Maneuver | Type | Summary |
 | --- | --- | --- |
-| [Chronal Aggression](chronal-aggression.md) | Strike | Make a ranged maneuver attack against one creature within 25 feet plus 5 feet per two initiator levels, using its Touch Defense. On a hit, deal 2d6 + your initiation modifier Force damage. The target makes a Constitution saving throw. |
+| [Chronal Aggression](chronal-aggression.md) | Strike | Make a ranged maneuver attack with Advantage against one creature within 25 feet plus 5 feet per two initiator levels. On a hit, deal 2d6 + your initiation modifier Force damage. The target makes a Constitution saving throw. |
 | [Rapid Strike](rapid-strike.md) | Strike | Make two melee weapon attacks against the same creature. |
 | [Temporal Burn](temporal-burn.md) | Strike | Make a weapon attack against a creature or object. On a hit, add 2d6 damage of its type and ignore damage mitigation and an object’s damage threshold. |
 | [Unhindered Step](unhindered-step.md) | Boost | Your walking Speed increases by 30 feet until the start of your next turn. |
@@ -103,7 +103,7 @@ A **Time Focus check** is a Wisdom (Insight) check. Techniques that use Touch De
 | Maneuver | Type | Summary |
 | --- | --- | --- |
 | [Sands of Time Hurricane](sands-of-time-hurricane.md) | Strike | Make two melee weapon attack rolls with a +4 bonus to each. Compare each roll to each enemy’s AC within your reach. Use the same damage roll for all targets hit by a given attack. |
-| [Temporal Dilation](temporal-dilation.md) | Strike | Make a melee maneuver attack against one creature, using its Touch Defense. On a hit it disappears for 1d4 rounds, or 1 round if it succeeds on a Wisdom saving throw. While gone, it takes no turns, cannot be affected, and experiences no passage of time. |
+| [Temporal Dilation](temporal-dilation.md) | Strike | Make a melee maneuver attack with Advantage against one creature. On a hit it disappears for 1d4 rounds, or 1 round if it succeeds on a Wisdom saving throw. While gone, it takes no turns, cannot be affected, and experiences no passage of time. |
 | [Beat the Clock](beat-the-clock.md) | Counter | As a Reaction when a creature starts or ends its turn, take one Action immediately. You can gain only one Action per round from this technique. |
 
 ## Tier 8

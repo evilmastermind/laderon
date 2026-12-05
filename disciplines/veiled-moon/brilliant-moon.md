@@ -17,4 +17,4 @@ Tier 3 Strike
 
 ## Effect
 
-Make a weapon attack using the target’s Touch Defense in place of AC. On a hit, add 4d4 Force damage.
+Make a weapon attack with Advantage. On a hit, add 4d4 Force damage.

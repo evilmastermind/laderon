@@ -40,7 +40,7 @@ These entries explain terms used by techniques. They apply only when a technique
 - **Grave Temporary Hit Points.** Add all Temporary Hit Points granted by this discipline together, to a maximum of half your Hit Point maximum, rounded down. Each grant expires after 1 hour. If you receive ordinary Temporary Hit Points, choose whether to keep the Grave pool or replace it with the new amount, as normal.
 - **Grave Drain.** Each level imposes a −1 penalty on attack rolls, ability checks, and saving throws and reduces Hit Point maximum by 5 (minimum 1), without changing the target's level. All levels from these techniques end when Initiative ends, or after 1 minute outside Initiative.
 - **Grave Wound.** A creature within reach can take an Action to close the wound with a DC 15 Wisdom (Medicine) check plus the increase in the technique. When a spell or similar magical effect heals the target, its originator can attempt a check using its spellcasting ability (Wisdom if it has none) against DC 11 + your initiator level. Closing the wound ends the bleeding. The healing occurs either way.
-- Use [Steel Serpent's Drain rule](../steel-serpent/README.md#discipline-rules), [Eternal Guardian's Shaken rule](../eternal-guardian/README.md#discipline-rules), and [Scarlet Throne's Touch Defense](../scarlet-throne/README.md#discipline-rules) where referenced. The poison immunity clause for Pranas and Stings does not apply to Grave Drain or Grave Wounds.
+- Use [Steel Serpent's Drain rule](../steel-serpent/README.md#discipline-rules) and [Eternal Guardian's Shaken rule](../eternal-guardian/README.md#discipline-rules) where referenced. The poison immunity clause for Pranas and Stings does not apply to Grave Drain or Grave Wounds.
 
 ## Tier 1
 
@@ -58,7 +58,7 @@ These entries explain terms used by techniques. They apply only when a technique
 | Maneuver | Type | Summary |
 | --- | --- | --- |
 | [Headstone Breaking Strike](headstone-breaking-strike.md) | Strike | On a hit, choose Strength, Dexterity, or Constitution. The target suffers 1d4 Drain to that score. |
-| [Raging Specter Strike](raging-specter-strike.md) | Strike | Make a melee weapon attack using the target’s Touch Defense instead of its AC. |
+| [Raging Specter Strike](raging-specter-strike.md) | Strike | Make a melee weapon attack with Advantage. |
 | [Stalking Ghoul](stalking-ghoul.md) | Boost | Until the start of your next turn, gain +4 to Dexterity (Stealth) checks. If already Hidden, you can remain Hidden while moving through an open space unless you otherwise reveal yourself. Normal cover and obscurity requirements return when the effect ends. |
 | [Chilling Grave Defense](chilling-grave-defense.md) | Counter | When a creature targets you with an attack, its Strength and Dexterity scores decrease by 4 (minimum 1) until the end of its next turn. Apply the reduction before resolving the attack roll and damage. |
 | [Rattling Skeleton Parry](rattling-skeleton-parry.md) | Counter | When you would take damage, use this Reaction. Until the start of your next turn, including against that damage, reduce Cold damage you take by 10 and nonmagical weapon damage you take by 5 unless the weapon dealt Bludgeoning damage. **Grave Call:** Also gain +1 AC until that time. |

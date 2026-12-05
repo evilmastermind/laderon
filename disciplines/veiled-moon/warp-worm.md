@@ -17,4 +17,4 @@ Tier 5 Strike
 
 ## Effect
 
-Make a melee maneuver attack against a creature within your unarmed reach using its Touch Defense. On a hit, it takes 10d6 Force damage. You can then teleport adjacent to another creature within 20 feet of the first target and repeat the attack against it, up to three different targets total. The sequence ends on a miss. After the final attack, teleport to an unoccupied space within 15 feet of the last creature attacked.
+Make a melee maneuver attack with Advantage against a creature within your unarmed reach. On a hit, it takes 10d6 Force damage. You can then teleport adjacent to another creature within 20 feet of the first target and repeat the attack against it, up to three different targets total. The sequence ends on a miss. After the final attack, teleport to an unoccupied space within 15 feet of the last creature attacked.

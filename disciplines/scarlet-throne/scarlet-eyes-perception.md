@@ -17,4 +17,4 @@ Tier 3 Boost
 
 ## Effect
 
-Choose one creature you can see. The next melee weapon attack you make against it this turn uses its Touch Defense in place of AC. See the discipline rules.
+Choose one creature you can see. The next melee weapon attack you make against it this turn has Advantage.

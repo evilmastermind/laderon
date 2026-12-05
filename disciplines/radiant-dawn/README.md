@@ -30,7 +30,7 @@ These rules apply when you acquire this discipline. Benefits with a stated condi
 All Radiant Dawn techniques are Magical.
 
 - **Essence.** Your pool equals the number of Radiant Dawn techniques you know, capped at the highest tier among them. As a Bonus Action, redistribute unbound points among your prepared maneuvers and known stances that have an Essence effect. Capacity per technique is 1 point at levels 1–5, 2 at 6–11, 3 at 12–17, and 4 at 18–20. On expending a maneuver, its invested points become bound until it is recovered. A stance uses its current allocation. A non-stance effect uses the allocation at initiation. Healing pools cannot be negative.
-- **Sun's Gleam.** When an Essence-compatible Strike lets you make a ranged weapon attack, you can instead make a ranged attack against [Touch Defense](../scarlet-throne/README.md#discipline-rules) within your Dawn Reach, using your Proficiency Bonus plus Strength or Dexterity. It requires no free hand and on a hit deals 1d6 + initiation modifier Force damage, plus the Strike's usual riders. You may choose to deal Gentle Damage with it.
+- **Sun's Gleam.** When an Essence-compatible Strike lets you make a ranged weapon attack, you can instead make a ranged attack with Advantage within your Dawn Reach, using your Proficiency Bonus plus Strength or Dexterity. It requires no free hand and on a hit deals 1d6 + initiation modifier Force damage, plus the Strike's usual riders. You may choose to deal Gentle Damage with it.
 
 ### Technique Reference
 

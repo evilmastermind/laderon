@@ -31,12 +31,6 @@ These rules apply when you acquire this discipline. Benefits with a stated condi
 
 To initiate a Scarlet Throne technique you must wield a melee weapon and cannot wield a Shield or a second weapon. A single weapon wielded in two hands is allowed by this general rule, but [Scarlet Einhander](scarlet-einhander.md) requires wielding it in one hand.
 
-### Technique Reference
-
-These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
-
-**Touch Defense.** For a technique that bypasses armor, use 10 + the target's Dexterity modifier, plus AC bonuses from spells, magical protection other than armor and Shields, and cover. Unarmored Defense applies if it would give a higher result. Ignore AC granted by worn armor, natural armor, and Shields.
-
 ## Tier 1
 
 | Maneuver | Type | Summary |
@@ -63,7 +57,7 @@ These entries explain terms used by techniques. They apply only when a technique
 | --- | --- | --- |
 | [Dazing Attack](dazing-attack.md) | Strike | On a hit, add 3d6 damage of its type. The target must succeed on a Constitution saving throw or be Dazed until the end of its next turn. |
 | [Strike of Defeat](strike-of-defeat.md) | Strike | On a hit, check the target’s Hit Points before applying the damage. Add 8d6 damage of the attack’s type if it was one-quarter of its maximum, or 4d6 if it was three-quarters. |
-| [Scarlet Eye’s Perception](scarlet-eyes-perception.md) | Boost | Choose one creature you can see. The next melee weapon attack you make against it this turn uses its Touch Defense in place of AC. See the discipline rules. |
+| [Scarlet Eye’s Perception](scarlet-eyes-perception.md) | Boost | Choose one creature you can see. The next melee weapon attack you make against it this turn has Advantage. |
 | [Unfettered Movement](unfettered-movement.md) | Stance | Your Speed increases by 10 feet and you gain +4 AC against Opportunity Attacks. |
 
 ## Tier 4

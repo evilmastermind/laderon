@@ -17,4 +17,4 @@ Tier 3 Counter
 
 ## Effect
 
-When a spell or similar magical effect targets you, make a Shield Defense roll against its save DC. If it has no save DC, use 10 + the originator's Proficiency Bonus + its relevant ability modifier (choose its Intelligence modifier if no ability is specified). On a success, you are unaffected.
+When a spell or similar magical effect targets you, make a Shield Defense roll against its save DC. If it has no save DC, use 8 + the originator's Proficiency Bonus + its relevant ability modifier (choose its Intelligence modifier if no ability is specified). On a success, you are unaffected.

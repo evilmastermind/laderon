@@ -36,8 +36,8 @@ All Elemental Flux techniques are Magical.
 
 These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
 
-- **Flux Ray.** Make a ranged maneuver attack against [Touch Defense](../scarlet-throne/README.md#discipline-rules), using the range and damage of its technique. A ray that deals no weapon damage does not add an ability modifier to damage unless the entry says otherwise.
-- **Flux Dispelling DC.** For a spell, use 10 + its spell level. For a similar ability, use its save DC if given, otherwise 10 + source Proficiency Bonus + its relevant ability modifier. Treat a nonspell ability's effective level as the source's Proficiency Bonus for healing or damage.
+- **Flux Ray.** Make a ranged maneuver attack with Advantage, using the range and damage of its technique. A ray that deals no weapon damage does not add an ability modifier to damage unless the entry says otherwise.
+- **Flux Dispelling DC.** For a spell, use 10 + its spell level. For a similar ability, use its save DC if given, otherwise 8 + the source's Proficiency Bonus + its relevant ability modifier. Treat a nonspell ability's effective level as the source's Proficiency Bonus for healing or damage.
 - **Burning.** A creature takes 1d6 Fire damage at the start of each of its turns for the listed duration. It or a creature within 5 feet can use an Action to extinguish it. Immersion also ends ordinary flames.
 - **Entangled.** The target's Speeds are halved and it has Disadvantage on Dexterity saving throws and attack rolls.
 

@@ -66,7 +66,7 @@ These entries explain terms used by techniques. They apply only when a technique
 | Maneuver | Type | Summary |
 | --- | --- | --- |
 | [Greater Snapping Strike](greater-snapping-strike.md) | Strike | On a hit, add 3d6 damage of its type and ignore damage mitigation. |
-| [Burnished Shell](burnished-shell.md) | Counter | When a spell or similar magical effect targets you, make a Shield Defense roll against its save DC. If it has no save DC, use 10 + the originator's Proficiency Bonus + its relevant ability modifier (choose its Intelligence modifier if no ability is specified). On a success, you are unaffected. |
+| [Burnished Shell](burnished-shell.md) | Counter | When a spell or similar magical effect targets you, make a Shield Defense roll against its save DC. If it has no save DC, use 8 + the originator's Proficiency Bonus + its relevant ability modifier (choose its Intelligence modifier if no ability is specified). On a success, you are unaffected. |
 | [Tortoise Defense](tortoise-defense.md) | Counter | When an attack hits you, reduce damage dealt to you by the hit by 20. Your Speed is reduced by 10 feet during your next turn. |
 | [Iron Tortoise Stance](iron-tortoise-stance.md) | Stance | Count as one size larger when you resist Grapples, Shoves, and maneuvers that move creatures against their will. Your reach increases by 5 feet for Opportunity Attacks. Once per round, you may make one Opportunity Attack without spending a Reaction. |
 

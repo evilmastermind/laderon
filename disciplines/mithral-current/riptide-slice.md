@@ -17,4 +17,4 @@ Tier 8 Strike
 
 ## Effect
 
-Make a melee weapon attack. If you Quick Draw, use the target’s Touch Defense instead of its AC. On a hit, add 12d6 damage of the attack’s type.
+Make a melee weapon attack. If you Quick Draw, the attack has Advantage. On a hit, add 12d6 damage of the attack’s type.

@@ -21,4 +21,4 @@ Make a weapon attack. On a hit, add 1d6 damage of its type. The target must succ
 
 **Power Points.** Apply the standard strike augmentation.
 
-**Psionic Focus.** Either replace the weapon attack with a melee maneuver attack against Touch Defense that deals no damage, or deny the target its saving throw. Choose only one per use.
+**Psionic Focus.** Either replace the weapon attack with a melee maneuver attack with Advantage that deals no damage, or deny the target its saving throw. Choose only one per use.

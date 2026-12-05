@@ -17,4 +17,4 @@ Tier 2 Strike
 
 ## Effect
 
-Make a melee or ranged maneuver attack using the target’s Touch Defense, with melee reach 5 feet or ranged distance 30 feet. On a hit, deal Force damage equal to 3d6 plus your initiator level. You can target a creature you can see in the Border Ethereal.
+Make a melee or ranged maneuver attack with Advantage, with melee reach 5 feet or ranged distance 30 feet. On a hit, deal Force damage equal to 3d6 plus your initiator level. You can target a creature you can see in the Border Ethereal.

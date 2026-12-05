@@ -37,7 +37,7 @@ These entries explain terms used by techniques. They apply only when a technique
 
 A **Piercing Thunder weapon** is any weapon on the [Piercing Thunder favored weapons list](#favored-weapons).
 
-Use [Primal Fury's Charge option](../primal-fury/README.md#discipline-rules), [Eternal Guardian's Guardian Control options](../eternal-guardian/README.md#discipline-rules), [Iron Tortoise's Shield Bash](../iron-tortoise/README.md#discipline-rules), and [Scarlet Throne's Touch Defense](../scarlet-throne/README.md#discipline-rules) where referenced.
+Use [Primal Fury's Charge option](../primal-fury/README.md#discipline-rules), [Eternal Guardian's Guardian Control options](../eternal-guardian/README.md#discipline-rules), and [Iron Tortoise's Shield Bash](../iron-tortoise/README.md#discipline-rules) where referenced.
 
 ## Tier 1
 
@@ -54,7 +54,7 @@ Use [Primal Fury's Charge option](../primal-fury/README.md#discipline-rules), [E
 
 | Maneuver | Type | Summary |
 | --- | --- | --- |
-| [Armor-Piercing Thrust](armor-piercing-thrust.md) | Strike | Make a melee weapon attack against the target’s Touch Defense instead of its AC. |
+| [Armor-Piercing Thrust](armor-piercing-thrust.md) | Strike | Make a melee weapon attack with Advantage. |
 | [Throwing Thunder](throwing-thunder.md) | Strike | Throw a Piercing Thunder weapon as a ranged attack. Add 20 feet to both its normal and long ranges. If the weapon lacks Thrown, use a normal range of 20 feet and a long range of 60 feet. |
 | [Thunderous Fall](thunderous-fall.md) | Strike | Make a melee attack with a Piercing Thunder weapon. On a hit, add 2d6 damage of its type. A mounted target must succeed on a Dexterity saving throw or fall Prone in an unoccupied space of your choice within 5 feet of the mount. |
 | [Hastened Leap](hastened-leap.md) | Boost | Move up to 20 feet or make a Dexterity (Acrobatics) check with a +10 bonus to jump. If you jump, you can Long Jump up to the result in feet or High Jump up to half as many feet, without a running start. The Boost provides the movement for the move or jump. |

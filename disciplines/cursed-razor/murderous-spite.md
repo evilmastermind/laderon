@@ -17,4 +17,4 @@ Tier 2 Boost
 
 ## Effect
 
-Until the start of your next turn, your next melee attack against a Cursed creature uses its Touch Defense in place of its AC.
+Until the start of your next turn, your next melee attack against a Cursed creature has Advantage.

@@ -17,4 +17,4 @@ Tier 7 Strike
 
 ## Effect
 
-Make a melee maneuver attack using the target’s Touch Defense. On a hit, the target must succeed on a Charisma saving throw or teleport to an unoccupied space on a supporting surface you can see within 60 feet of it. It takes 10d6 Bludgeoning damage and has the Prone condition on arrival.
+Make a melee maneuver attack with Advantage. On a hit, the target must succeed on a Charisma saving throw or teleport to an unoccupied space on a supporting surface you can see within 60 feet of it. It takes 10d6 Bludgeoning damage and has the Prone condition on arrival.
