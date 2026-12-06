@@ -21,6 +21,14 @@ You can use your **Intelligence modifier** instead of the usual modifier for bot
 
 Club, Dagger, Greatsword, Light Hammer, Longsword, Mace, Rapier, Scimitar, Shortsword, Sickle.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**False Opening.** Present a misleading reflection of your guard. The next attack roll against you before the start of your next turn has Disadvantage.
+
+**Related skills.** Deception and Performance.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions

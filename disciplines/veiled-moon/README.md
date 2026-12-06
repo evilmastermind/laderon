@@ -21,6 +21,14 @@ You can use your **Dexterity modifier** instead of the usual modifier for both a
 
 Dagger, Greatsword, Javelin, Longsword, Rapier, Scimitar, Shortsword, Spear, and weapons used to make an attack with the Thrown property.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Slip Between.** Briefly withdraw through the boundary between worlds. Teleport up to 10 feet to an unoccupied space you can see.
+
+**Related skills.** Arcana and Stealth.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions

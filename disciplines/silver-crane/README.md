@@ -21,6 +21,14 @@ You can use your **Wisdom modifier** instead of the usual modifier for both atta
 
 Javelin, Light Hammer, Longbow, Maul, Shortbow, Spear, Warhammer.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Watchful Prayer.** Center yourself on protecting another soul. Choose yourself or one ally within 30 feet. Its next saving throw before the start of your next turn has Advantage.
+
+**Related skills.** Insight and Religion.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions

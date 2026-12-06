@@ -21,6 +21,14 @@ You can use your **Wisdom modifier** instead of the usual modifier for both atta
 
 Flail, Greatsword, Longsword, Rapier, Spear, Unarmed Strikes, and weapons created by a psionic feature.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Quiet the Mind.** Withdraw from distraction and reaffirm your convictions. Regain your Psionic Focus. This does not restore Power Points.
+
+**Related skills.** Insight and Religion.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions

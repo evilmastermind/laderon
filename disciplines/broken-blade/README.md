@@ -23,6 +23,14 @@ Club, Dagger, Light Hammer, Mace, Quarterstaff, Shortsword, Sickle, and Unarmed 
 
 Keep a hand free and gain no benefit from a Shield to use [Iron Hand Stance](iron-hand-stance.md). If you attack with a Quarterstaff while keeping that hand free, use its one-handed damage die.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Center of Balance.** Reset your breathing and fighting posture. You may stand from Prone without spending movement, then move up to 10 feet without provoking Opportunity Attacks.
+
+**Related skills.** Acrobatics and Athletics.
+
 ## Discipline Rules
 
 ### Technique Reference

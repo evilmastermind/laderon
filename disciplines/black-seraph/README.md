@@ -21,6 +21,14 @@ You can use your **Charisma modifier** instead of the usual modifier for both at
 
 Battleaxe, Flail, Glaive, Greataxe, Halberd, Handaxe, Morningstar, Pike.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Dreadful Poise.** Reassert your terrifying presence. Choose one enemy within 30 feet that can see you. Its first attack against you before the start of your next turn has Disadvantage.
+
+**Related skills.** Intimidation and Religion.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions

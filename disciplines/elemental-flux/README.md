@@ -21,6 +21,14 @@ You can use your **Intelligence modifier** instead of the usual modifier for bot
 
 Dagger, Dart, Handaxe, Javelin, Light Hammer, Scimitar, Shortsword, Spear, and Unarmed Strikes.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Rebalance the Elements.** Realign your elemental energy. You may change your active element and gain Resistance to its damage type until the start of your next turn.
+
+**Related skills.** Arcana and Nature.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions

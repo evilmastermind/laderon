@@ -95,8 +95,23 @@ For example, a Scarlet Throne disciple can use Wisdom for a Longsword attack and
 - **Boost.** Typically takes a Bonus Action and enhances attacks, movement, or another technique. Follow its individual timing.
 - **Counter.** Typically takes a Reaction when the listed trigger occurs. If it prevents a hit or otherwise modifies the triggering roll, resolve the Counter before applying the trigger's remaining effects. A Counter triggered by taking damage resolves after the damage. A Counter triggered by damage you would take resolves before the damage.
 - **Stance.** Enter or switch stances as a Bonus Action. Only one stance can be active at a time. It ends when you enter another, end it without an action, or become Incapacitated. Entering or ending a stance does not expend it.
-- Initiating a prepared Strike, Boost, or Counter expends it whether it succeeds or fails. In combat, you can take an Action to recover one expended maneuver of your choice. Outside combat, 5 minutes of practice recovers all expended maneuvers. Maneuvers cannot recover themselves.
+- Initiating a prepared Strike, Boost, or Counter expends it whether it succeeds or fails. See [Maneuver Recovery](#maneuver-recovery) to regain expended maneuvers. Maneuvers cannot recover themselves.
 - A maneuver marked **Magical** is a magical effect. It remains a maneuver when it refers to a spell for the shape or mechanics of its effect. A maneuver that expressly lets you cast a spell uses the rules for casting it. When more than one subsystem offers an augmentation for the same initiation, use only one. Options from the same subsystem apply together where an entry permits them.
+
+## Maneuver recovery
+
+At level 1, you gain the **Maneuver Recovery** feature described on your discipline's page. In combat, you can recover maneuvers in either of these ways:
+
+- **Single recovery.** Spend an Action to recover one expended maneuver of your choice.
+- **Discipline Recovery.** Spend both your Action and Bonus Action on your turn to recover up to a number of expended maneuvers of your choice equal to your initiation modifier (minimum two). You also gain your discipline's recovery benefit. You can use Discipline Recovery once per turn.
+
+You cannot initiate a maneuver on the same turn you use Discipline Recovery. You retain your normal movement and Reaction, and can initiate Counters on other creatures' turns. Movement granted by a recovery benefit is in addition to your normal movement, follows the usual movement rules, and provokes Opportunity Attacks unless the benefit says otherwise.
+
+You may recover before all your maneuvers are expended. Recover only expended, prepared maneuvers; recovery does not change your prepared selection. A maneuver's specific recovery restrictions still apply. Recovery does not restore other resources unless the recovery benefit explicitly says so.
+
+Recovery requires no ability check or skill proficiency. Each discipline lists skills that inspire its recovery activity. Its additional benefit is optional: having no eligible target or being unable to use that benefit does not prevent recovery.
+
+Outside combat, 5 minutes of practice recovers all expended maneuvers. A Short or Long Rest includes enough time for this practice.
 
 ## Durations and rolls
 

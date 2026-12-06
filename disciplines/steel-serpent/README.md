@@ -23,6 +23,14 @@ Blowgun, Club, Dagger, Scimitar, Shortsword, Sickle, and Unarmed Strikes.
 
 For ordinary Precision Damage eligibility, use a Finesse weapon (Dagger, Scimitar, or Shortsword) or a Ranged weapon (Blowgun) and meet the positional requirements below. Club, Sickle, and Unarmed Strikes need a technique that expressly permits them to qualify. Using Wisdom for an attack does not change its weapon properties.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Measure the Pulse.** Identify a vulnerable joint or break in breathing. Choose one creature you can see within 30 feet. Your next weapon hit against it before the end of your next turn deals an extra 1d6 damage of the weapon's type.
+
+**Related skills.** Insight and Medicine.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions

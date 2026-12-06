@@ -21,6 +21,14 @@ You can use your **Constitution modifier** instead of the usual modifier for bot
 
 Battleaxe, Glaive, Greataxe, Handaxe, Longsword, Morningstar, Shortsword, Sickle, Spear.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Grave Stillness.** Slow your breathing and gather grave energy around your wounds. Gain ordinary Temporary Hit Points equal to your Proficiency Bonus + initiation modifier, minimum one, lasting until the start of your next turn. These do not accumulate as Grave Temporary Hit Points.
+
+**Related skills.** Medicine and Religion.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions

@@ -23,6 +23,14 @@ Glaive, Halberd, Javelin, Lance, Pike, Spear, Trident.
 
 Two-Handed weapons remain favored because this discipline supports them. To use one with a Shield or another weapon, you must have an active stance that permits it: [Phalanx Lancer](phalanx-lancer.md) for a Shield, or [Twin Thunder Stance](twin-thunder-stance.md) for two weapons. Favored Weapons alone grants no such permission.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Set the Spear.** Establish a defensive perimeter with a favored melee weapon. Until the start of your next turn, a creature you can see provokes an Opportunity Attack when it voluntarily enters your reach with that weapon.
+
+**Related skills.** Athletics and Perception.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions

@@ -21,6 +21,14 @@ You can use your **Wisdom modifier** instead of the usual modifier for both atta
 
 Shortbow, Longbow, Hand Crossbow, Light Crossbow, Heavy Crossbow, Sling, firearm weapons, and weapons used to make an attack with the Thrown property.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Read the Wind.** Reassess distance, airflow, and your target's movement. Your next ranged weapon attack before the end of your next turn ignores Half Cover and Disadvantage caused by long range.
+
+**Related skills.** Perception and Survival.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions

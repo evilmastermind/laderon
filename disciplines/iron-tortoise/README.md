@@ -23,6 +23,14 @@ Battleaxe, Handaxe, Longsword, Mace, War Pick, and Shield Bashes.
 
 Use a weapon in one hand so you can keep your Shield donned. A Versatile weapon uses its one-handed damage die while you wield the Shield.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Defensive Focus.** Brace behind your Shield. Until the start of your next turn, while you have a Shield donned, your reach for Opportunity Attacks increases by 5 feet and you may move up to 10 feet before making an Opportunity Attack, as part of the same Reaction. Make the attack only if the provoking creature is within your reach after this movement. This movement provokes Opportunity Attacks normally.
+
+**Related skills.** Athletics and Perception.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions

@@ -21,6 +21,14 @@ You can use your **Charisma modifier** instead of the usual modifier for both at
 
 Flail, Glaive, Halberd, Light Hammer, Longbow, Maul, Pike, Shortbow, Warhammer.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Kindle Hope.** Steady an ally with reassuring words and sunlight. One ally within 30 feet gains Temporary Hit Points equal to your Proficiency Bonus + initiation modifier, minimum one, lasting until the start of your next turn.
+
+**Related skills.** Medicine and Persuasion.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions

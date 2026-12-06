@@ -23,6 +23,14 @@ Club, Dagger, Light Hammer, Mace, Quarterstaff, Scimitar, Shortsword, Sickle, Wh
 
 For techniques that use two held weapons, wield one in each hand. A Quarterstaff is Versatile and can be used in one hand with its one-handed damage die. The paired-weapons rule below also allows a melee weapon and an Unarmed Strike.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Coiling Steps.** Reestablish the rhythm between your weapons and footwork. Move up to 10 feet without provoking Opportunity Attacks. Your next Dexterity saving throw before the start of your next turn has Advantage.
+
+**Related skills.** Acrobatics and Performance.
+
 ## Discipline Rules
 
 ### Technique Reference

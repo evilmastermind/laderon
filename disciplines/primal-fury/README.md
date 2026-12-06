@@ -21,6 +21,14 @@ You can use your **Strength modifier** instead of the usual modifier for both at
 
 Battleaxe, Greataxe, Greatclub, Greatsword, Handaxe, Longsword, Maul, War Pick, Warhammer.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Predator's Prowl.** Gather momentum toward your prey. Move up to half your Speed toward an enemy you can see; this movement provokes Opportunity Attacks normally. Your next melee hit against that enemy before the end of your next turn deals extra damage of the attack's type equal to your Proficiency Bonus.
+
+**Related skills.** Athletics and Survival.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions

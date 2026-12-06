@@ -21,6 +21,14 @@ You can use your **Charisma modifier** instead of the usual modifier for both at
 
 Glaive, Greatsword, Halberd, Lance, Longsword, Maul, Pike, Rapier, Scimitar, Shortsword, Warhammer.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Rally the Pride.** Assess your formation and issue a command. One ally within 30 feet that can see or hear you may use its Reaction to move up to half its Speed without provoking Opportunity Attacks.
+
+**Related skills.** Insight and Persuasion.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions

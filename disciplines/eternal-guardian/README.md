@@ -21,6 +21,14 @@ You can use your **Charisma modifier** instead of the usual modifier for both at
 
 Glaive, Greatclub, Greatsword, Halberd, Longsword, Maul, Pike, Warhammer.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Renewed Oath.** Commit yourself to protecting one ally within 5 feet. Until the start of your next turn, enemies within your melee reach have Disadvantage on attacks against that ally while it remains within 5 feet of you.
+
+**Related skills.** Insight and Religion.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions

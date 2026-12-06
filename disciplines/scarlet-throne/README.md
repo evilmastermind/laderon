@@ -23,6 +23,14 @@ Dagger, Javelin, Longsword, Rapier, Scimitar, Shortsword, Spear.
 
 These weapons can all be wielded in one hand for [Scarlet Einhander](scarlet-einhander.md). A Versatile weapon uses its one-handed damage die in that stance. You cannot wield a Shield or a second weapon when initiating any Scarlet Throne technique.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Read the Guard.** Study one enemy you can see within 30 feet. Your next melee weapon attack against it before the end of your next turn has Advantage.
+
+**Related skills.** Insight and Perception.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions

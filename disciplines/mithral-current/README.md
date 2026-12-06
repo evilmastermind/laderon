@@ -23,6 +23,14 @@ Dagger, Glaive, Greatsword, Halberd, Longsword, Pike, Rapier, Scimitar, Shortswo
 
 Two-Handed weapons are allowed. To gain a Quick Draw benefit, the weapon must start sheathed or in the nonthreatening ready position described below; being favored does not satisfy that requirement.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Return to the Scabbard.** Sheathe one weapon as part of recovery and settle into a poised guard. While that weapon remains sheathed, gain +2 AC until the start of your next turn.
+
+**Related skills.** Performance and Sleight of Hand.
+
 ## Discipline Rules
 
 ### Technique Reference

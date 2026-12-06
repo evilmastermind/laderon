@@ -21,6 +21,14 @@ You can use your **Intelligence modifier** instead of the usual modifier for bot
 
 Dagger, Greatsword, Javelin, Longsword, Pike, Rapier, Scimitar, Shortsword, Spear.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Trace the Hex.** Study an enemy's defenses and weave a fresh curse. One creature you can see within 30 feet becomes Cursed until the end of your next turn. Normal curse immunity applies.
+
+**Related skills.** Arcana and Investigation.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions

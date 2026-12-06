@@ -21,6 +21,14 @@ You can use your **Wisdom modifier** instead of the usual modifier for both atta
 
 Dagger, Flail, Light Hammer, Maul, Scimitar, Shortsword, Warhammer.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Find the Still Moment.** Synchronize your breathing with the battle's rhythm. Gain +2 AC and +2 to Dexterity saving throws until the start of your next turn.
+
+**Related skills.** Insight and Perception.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions

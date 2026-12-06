@@ -21,6 +21,14 @@ You can use your **Dexterity modifier** instead of the usual modifier for both a
 
 Blowgun, Hand Crossbow, Heavy Crossbow, Light Crossbow, Longbow, Shortbow, Sling, firearm weapons, and weapons used to make an attack with the Thrown property.
 
+## Maneuver Recovery
+
+When you use [Discipline Recovery](../../rules/Initiation.md#maneuver-recovery), recover maneuvers using the shared rules and gain the following benefit.
+
+**Trace the Shot.** Rehearse the precise shot needed to disrupt your opponent. Your next Gale Control check before the end of your next turn has Advantage. This grants no additional control attempt.
+
+**Related skills.** Perception and Sleight of Hand.
+
 ## Discipline Rules
 
 ### Starting Benefits and Restrictions
