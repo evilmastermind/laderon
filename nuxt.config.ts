@@ -1,4 +1,8 @@
 export default defineNuxtConfig({
+  devServer: {
+    host: '0.0.0.0', // or a specific IP like '192.168.1.50'
+    port: 3006,
+  },
   compatibilityDate: '2026-11-01',
   modules: ['@nuxt/ui', '@nuxt/content'],
   css: ['~/assets/css/main.css'],
