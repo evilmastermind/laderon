@@ -37,20 +37,80 @@ These rules apply when you acquire this discipline. Benefits with a stated condi
 
 All Radiant Dawn techniques are Magical.
 
-- **Essence.** Your pool equals the number of Radiant Dawn techniques you know, capped at the highest tier among them. As a Bonus Action, redistribute unbound points among your prepared maneuvers and known stances that have an Essence effect. Capacity per technique is 1 point at levels 1–5, 2 at 6–11, 3 at 12–17, and 4 at 18–20. On expending a maneuver, its invested points become bound until it is recovered. A stance uses its current allocation. A non-stance effect uses the allocation at initiation. Healing pools cannot be negative.
-- **Sun's Gleam.** When an Essence-compatible Strike lets you make a ranged weapon attack, you can instead make a ranged attack with Advantage within your Dawn Reach, using your Proficiency Bonus plus Strength or Dexterity. It requires no free hand and on a hit deals 1d6 + initiation modifier Force damage, plus the Strike's usual riders. You may choose to deal Gentle Damage with it.
+#### Essence
+
+Essence points strengthen the **Essence** effect listed in a technique. Assigning points to a technique is called **investing Essence** in it. A technique can be used without investing any Essence; it then has only its normal effect.
+
+- **Your pool.** Count the Radiant Dawn maneuvers and stances you know. Your total Essence equals that count or the highest tier among those techniques, whichever is lower.
+- **Investing and moving points.** As a Bonus Action, assign or move any unbound Essence points among your prepared maneuvers and known stances that have an Essence effect. Unbound points are those not locked in an expended maneuver. Each point can be invested in only one technique at a time. Unassigned points are also available to invest.
+- **Bound points.** When you expend a maneuver, the points invested in it become bound. They remain invested in that maneuver and cannot be moved elsewhere until you recover it, even if the maneuver failed or its effect has ended. Recovering the maneuver makes those points available to move again with the usual Bonus Action.
+- **When to count invested points.** A maneuver uses the number of points invested when you initiate it. Moving Essence later does not change that use of the maneuver. A stance uses its current investment, so its Essence benefit changes when you move points into or out of it.
+
+The maximum investment in any one technique depends on your initiator level:
+
+| Initiator level | Maximum Essence per technique |
+| --- | ---: |
+| 1–5 | 1 |
+| 6–11 | 2 |
+| 12–17 | 3 |
+| 18–20 | 4 |
+
+For example, if you know seven Radiant Dawn techniques and the highest is tier 2, you have **2 Essence points**. At initiator level 3, you can invest at most 1 point in each technique. If you invest 1 point in Curate's Strike and then use it, that point stays bound to Curate's Strike until you recover the maneuver.
+
+#### Sun's Gleam
+
+When a Strike with an Essence effect lets you make a ranged weapon attack, you may replace that attack with **Sun's Gleam**, a ray of force. You do not need to invest Essence to use this option.
+
+- **Attack roll.** Make a ranged attack with Advantage, adding your Proficiency Bonus and your choice of Strength or Dexterity modifier.
+- **Range.** The target must be within your Dawn Reach.
+- **Damage.** On a hit, deal 1d6 + your initiation modifier Force damage in place of the weapon attack's normal damage. Apply the Strike's other effects as usual, including any extra damage or healing it grants.
+- **Hands and gentle damage.** This attack requires no free hand. You may choose to deal [Gentle Damage](#gentle-damage) with it.
 
 ### Technique Reference
 
 These entries explain terms used by techniques. They apply only when a technique or rule calls for them; they do not grant additional abilities or let you use techniques you have not learned.
 
-**Dawn Reach** is 25 feet plus 5 feet per two initiator levels.
+For Decree of Torment, see [Guardian Control](../eternal-guardian/README.md#discipline-rules).
 
-- **Gentle Damage.** Damage still reduces Hit Points. When it reduces a creature to 0 Hit Points, the creature instead has 1 Hit Point and the Unconscious condition until it regains any Hit Points or a creature uses an Action to wake it. A creature that cannot be knocked Unconscious takes half damage instead.
-- **Purifying Save.** The ally repeats a saving throw it made or could normally make against one ongoing effect that allows repeat saving throws or whose duration is measured in rounds. Use the original save and DC. A success ends the effect on the ally. A failure imposes no additional consequence.
-- **Armaments.** When a technique such as [Armaments of the Empire](armaments-of-the-empire.md) empowers weapons, choose one property for each empowered weapon. These level thresholds determine the available properties; they do not grant the ability to empower a weapon on their own. An empowered weapon's attacks count as magical. From initiator level 1 choose +1 to attack and damage, 1d4 extra Radiant damage on a hit, or return to the wielder immediately after a Thrown attack. From level 10 you may instead choose +2 to attack and damage, or 2d6 extra Acid, Cold, Fire, Lightning, or Radiant damage on a hit. From level 15 you may instead choose +3 to attack and damage or 3d6 extra damage of one of those types. From level 20 these last options improve to +4 and 4d6 respectively. A numerical bonus does not stack with a similar bonus the weapon already has.
-- **Sunlight Shield.** These panels are created by [Stance of the Sunlight Shield](stance-of-the-sunlight-shield.md), not by acquiring the discipline. A shield is an immobile floating panel up to 10 feet square and 1 inch thick, at any angle. It can support weight and gives Total Cover unless an attack or spell can destroy it. It has 1 Hit Point, AC 10, and a damage threshold equal to your initiator level + initiation modifier (minimum 0), which is subtracted from damage that hits the panel. A hit that destroys it passes through with any remaining damage against its original target if the attack roll also hits that target. The shield otherwise follows Wall of Force for what can pass through it. When entering the stance, designate any allies whose effects pass through your shields unhindered.
-- See [Guardian Control](../eternal-guardian/README.md#discipline-rules) for Decree of Torment.
+#### Dawn Reach
+
+Your **Dawn Reach** is **25 feet + 5 feet for every two initiator levels**, rounding down when dividing your level by two. For example, it is 25 feet at level 1, 30 feet at level 3, and 35 feet at level 4.
+
+This is the range used by techniques that refer to Dawn Reach. It does not increase your weapon's normal reach or range unless a technique says it does.
+
+#### Healing pools
+
+A **healing pool** is the total number of Hit Points a technique lets you restore, not an amount for each recipient. Add any healing granted by invested Essence, then divide the total among the recipients allowed by the technique. You choose the amounts, and may give the entire pool to one eligible recipient.
+
+Each recipient regains only the Hit Points you allocate to it. The total pool cannot be less than 0. If a technique gives you a choice between healing and another benefit, you receive only the benefit you choose unless it explicitly grants both.
+
+#### Gentle Damage
+
+Gentle Damage reduces Hit Points as usual, with these exceptions:
+
+- If it would reduce a creature to 0 Hit Points, that creature instead has **1 Hit Point** and the **Unconscious** condition. The condition ends when it regains any Hit Points or a creature uses an Action to wake it.
+- A creature that cannot be knocked Unconscious takes **half damage** instead.
+
+#### Purifying Save
+
+A Purifying Save gives an ally an immediate extra saving throw against **one ongoing effect**. The ally spends no Action or Reaction to make this save.
+
+Choose an effect that meets both of these requirements:
+
+- The ally has made, or could normally make, a saving throw against it.
+- The effect allows repeated saving throws, or its duration is measured in rounds.
+
+The ally makes the save immediately, using the **same ability and DC as the original effect**, rather than your maneuver save DC. It does not need to wait for the effect's normal saving throw timing.
+
+On a success, the chosen effect ends on that ally. On a failure, the effect continues without any additional consequence from this extra save. A Purifying Save does not allow an ally to remove an effect that never permits it a saving throw.
+
+#### Armaments
+
+When a technique such as [Armaments of the Empire](armaments-of-the-empire.md) empowers weapons, choose one property for each empowered weapon. These level thresholds determine the available properties; they do not grant the ability to empower a weapon on their own. An empowered weapon's attacks count as magical. From initiator level 1 choose +1 to attack and damage, 1d4 extra Radiant damage on a hit, or return to the wielder immediately after a Thrown attack. From level 10 you may instead choose +2 to attack and damage, or 2d6 extra Acid, Cold, Fire, Lightning, or Radiant damage on a hit. From level 15 you may instead choose +3 to attack and damage or 3d6 extra damage of one of those types. From level 20 these last options improve to +4 and 4d6 respectively. A numerical bonus does not stack with a similar bonus the weapon already has.
+
+#### Sunlight Shield
+
+These panels are created by [Stance of the Sunlight Shield](stance-of-the-sunlight-shield.md), not by acquiring the discipline. A shield is an immobile floating panel up to 10 feet square and 1 inch thick, at any angle. It can support weight and gives Total Cover unless an attack or spell can destroy it. It has 1 Hit Point, AC 10, and a damage threshold equal to your initiator level + initiation modifier (minimum 0), which is subtracted from damage that hits the panel. A hit that destroys it passes through with any remaining damage against its original target if the attack roll also hits that target. The shield otherwise follows Wall of Force for what can pass through it. When entering the stance, designate any allies whose effects pass through your shields unhindered.
 
 ## Tier 1
 
@@ -67,7 +127,7 @@ These entries explain terms used by techniques. They apply only when a technique
 
 | Maneuver | Type | Summary |
 | --- | --- | --- |
-| [Curate's Strike](curates-strike.md) | Strike | On a hit, either use the healing pool or give an ally within your Dawn Reach a Purifying Save. Divide 2 times your initiation modifier Hit Points of healing among yourself and any allies in your Dawn Reach. |
+| [Curate's Strike](curates-strike.md) | Strike | On a hit, choose either to divide healing equal to twice your initiation modifier among yourself and allies within your Dawn Reach, or give one ally in that range a Purifying Save. Essence adds 4 healing per point to the healing option. |
 | [Decree of Torment](decree-of-torment.md) | Strike | Brand a target so allies can spend the brands to disarm, move, or otherwise control it while attacking. |
 | [Expose Weakness](expose-weakness.md) | Boost | On a hit it deals no damage and attack rolls against the target have Advantage until the end of its next turn. |
 | [Healer's Bane](healers-bane.md) | Counter | Steal an enemy’s healing to redistribute it to allies and damage the intended recipients. |
@@ -78,7 +138,7 @@ These entries explain terms used by techniques. They apply only when a technique
 | Maneuver | Type | Summary |
 | --- | --- | --- |
 | [Disrupt Essence](disrupt-essence.md) | Strike | On a hit, the target must succeed on a Wisdom saving throw or lose access to one feature you know it has for a number of rounds equal to your initiation modifier. Choose a nonspell activated ability, a special sense, or one nonwalking Speed. |
-| [Lifeburst Strike](lifeburst-strike.md) | Strike | On a hit, add 1d6 damage of its type, then either use the healing pool or give one ally within your Dawn Reach a Purifying Save. Divide 3 times your initiation modifier Hit Points of healing among yourself and any allies in your Dawn Reach. |
+| [Lifeburst Strike](lifeburst-strike.md) | Strike | On a hit, add 1d6 damage of the attack's type, then choose either to divide healing equal to three times your initiation modifier among yourself and allies within your Dawn Reach, or give one ally in that range a Purifying Save. Essence adds 5 healing per point to the healing option. |
 | [Decree of Death](decree-of-death.md) | Boost | A damage-free hit marks a creature. The next damaging attack from you or an ally deals 50% more damage. |
 | [Armaments of the Empire](armaments-of-the-empire.md) | Stance | Empower several nearby weapons with selectable magical properties. |
 
